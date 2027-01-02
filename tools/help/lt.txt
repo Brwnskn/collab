@@ -468,6 +468,8 @@ Mokamame plane nėra nei laiko ribos, nei 20 žinučių dienos ribos. Kad pamaty
 Mokamas planas kas mėnesį atsinaujina pats per parduotuvę, kurioje sumokėjai. Kad pamatytum datą, atverk Nustatymai, tada Planai. Ten parašyta, kada planas atsinaujina arba kada baigiasi, jei jo atsisakei.
 Jei mokėjimas nepavyksta, CollabRater tau pasako. Atverk Planai ir paliesk „Atšaukti, pakeisti kortelę ar peržiūrėti kvitus“. Atsidaro pačios parduotuvės puslapis, ten gali pakeisti kortelę arba atsisakyti plano. CollabRater niekada nemato tavo kortelės numerio. Pakeitus kortelę gali praeiti šiek tiek laiko, kol parduotuvė pabandys dar kartą.
 Planas keičiamas ten, kur buvo nupirktas. Jei mygtuko nėra, atverk CollabRater įrenginyje su ta parduotuve. Jei mokėjai mūsų svetainėje, prisijunk ten.
+Kad pamatytum, ką sumokėjai, paliesk ten „Mokėjimų istorija“. Sąraše yra kiekvieno mokėjimo data ir parduotuvė, o suma – kai parduotuvė ją mums praneša. Nepavykęs mokėjimas taip pat rodomas. Mokesčiai, grąžinti pinigai ir kvitai yra pačios parduotuvės puslapyje.
+Jei moki per programėlių parduotuvę, pinigus nuskaito parduotuvė, o ne CollabRater. Ginčus dėl mokėjimų sprendžia parduotuvė, ir CollabRater jų nekontroliuoja. Kreipkis į parduotuvę.
 ## Atsisakyk plano
 Atsisakyk jo parduotuvėje, per kurią moki. Mokamas planas lieka tau iki mėnesio pabaigos. CollabRater paskyros ištrynimas nesustabdo mokėjimų parduotuvėje, todėl pirmiausia atsisakyk ten.
 

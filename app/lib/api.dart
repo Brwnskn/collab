@@ -64,6 +64,18 @@ class Account {
   final String? unresolved;
 }
 
+/// One line of the billing history.
+class Payment {
+  const Payment(this.store, this.at, {this.failed = false, this.millis, this.currency});
+  final String store;
+  final DateTime at;
+  final bool failed;
+
+  /// A thousandth of the money's main unit, so \$5.00 is 5000. Null when the store does not say.
+  final int? millis;
+  final String? currency;
+}
+
 class SignedInDevice {
   const SignedInDevice(this.name, {required this.thisDevice});
   final String name;
@@ -108,6 +120,9 @@ abstract class Api {
 
   /// The store's own page to cancel, change the card or see receipts.
   Future<String> manage(String token) async => throw ApiError('payment_not_connected');
+
+  /// What this account has paid, newest first.
+  Future<List<Payment>> payments(String token) async => const [];
 
   /// Where video calls are introduced. Null as long as there is no server.
   Uri? get callServer => null;
@@ -239,6 +254,13 @@ class HttpApi extends Api {
 
   @override
   Future<String> manage(String token) async => (await _call('POST', '/v1/billing/manage', body: const {}, token: token))['url'] as String;
+
+  @override
+  Future<List<Payment>> payments(String token) async => [
+        for (final p in ((await _call('GET', '/v1/billing/history', token: token))['payments'] as List).cast<Map>())
+          Payment(p['store'] as String, DateTime.fromMillisecondsSinceEpoch((p['at'] as num).toInt()),
+              failed: p['failed'] == true, millis: (p['millis'] as num?)?.toInt(), currency: p['currency'] as String?),
+      ];
 
   @override
   Future<void> leave(String ticket) => _call('POST', '/v1/leave', body: {'ticket': ticket});

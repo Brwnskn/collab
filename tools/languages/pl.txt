@@ -751,6 +751,11 @@
 764|Zapłacono przez: {store}
 765|Anuluj, zmień kartę lub zobacz rachunki
 766|Ostatnia płatność się nie powiodła. Sprawdź kartę lub ją zmień, żeby płatny plan mógł trwać dalej.
+767|Historia płatności
+768|Nie ma jeszcze płatności.
+769|Nie zapłacono
+770|Podatek, zwroty i rachunki są na stronie samego sklepu.
+771|Jeśli płacisz przez sklep z aplikacjami, opłatę pobiera sklep, a nie CollabRater. Sporami o płatności zajmuje się sklep i CollabRater nie ma na nie wpływu. Skontaktuj się ze sklepem.
 1001|Twój kod CollabRater
 1002|Twój kod CollabRater to {code}\n\nDziała przez {minutes} minut. Nie podawaj go nikomu.\n\nJeśli nie prosiłeś o ten kod, zignoruj tę wiadomość.
 1003|Logowanie do CollabRatera

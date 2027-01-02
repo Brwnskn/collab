@@ -468,6 +468,8 @@ Platený program nemá časový limit ani denný strop 20 správ. Otvor Nastaven
 Platený program sa každý mesiac obnoví sám cez obchod, v ktorom platíš. Dátum nájdeš, keď otvoríš Nastavenia a potom Programy. Je tam, kedy sa program obnoví alebo kedy sa končí, ak ho zrušíš.
 Ak platba neprejde, CollabRater ti to povie. Otvor Programy a ťukni na „Zrušiť, zmeniť kartu alebo zobraziť účtenky“. Otvorí sa stránka samotného obchodu a tam môžeš zmeniť kartu alebo program zrušiť. CollabRater nikdy nevidí číslo tvojej karty. Po zmene karty môže chvíľu trvať, kým to obchod skúsi znova.
 Program sa mení tam, kde bol kúpený. Ak tlačidlo chýba, otvor CollabRater na zariadení s týmto obchodom. Ak platíš na našom webe, prihlás sa tam.
+Čo je už zaplatené, uvidíš, keď tam ťukneš na „História platieb“. Zoznam ukazuje každú platbu s dátumom a obchodom a sumu, ak nám ju obchod oznámi. Je v ňom aj platba, ktorá neprešla. Daň, vrátené peniaze a účtenky sú na stránke samotného obchodu.
+Ak platíš cez obchod s aplikáciami, peniaze ti účtuje obchod, nie CollabRater. Spory o platby rieši obchod a CollabRater na ne nemá vplyv. Obráť sa, prosím, na obchod.
 ## Zrušenie
 Zruš program v obchode, cez ktorý platíš. Platený program ti zostane do konca mesiaca. Vymazanie účtu CollabRater platby v obchode nezastaví, preto to najprv zruš tam.
 

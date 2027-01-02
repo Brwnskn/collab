@@ -6,7 +6,7 @@ You must be 18 or older, wherever you live. You confirm your age when you regist
 ## What is not allowed
 You may not use CollabRater to threaten anyone, or to plan or cause harm. You may not use it for sexual content involving anyone under 18, for fraud, for breaking into anything, or to interfere with the service. Dark or violent fiction is allowed, but not real instructions for hurting people. We may block an account that breaks these rules or seems to belong to someone under 18. The app shows how to ask for a review.
 ## Plans and price
-The free plan gives 10 hours of active time a week. Unused time does not carry over, and the hours start again on Monday. The paid plan has no weekly time limit. The full price shows before you pay. It renews every month until you cancel.
+The free plan gives 10 hours of active time a week. Unused time does not carry over, and the hours start again on Monday. The paid plan has no weekly time limit. The full price shows before you pay. It renews every month until you cancel. If you pay through an app store, the store charges you, not CollabRater. The store handles billing disputes, and CollabRater has no control over them. Please contact the store.
 ## Your own keys and what the AIs cost
 CollabRater does not pay for your pass keys. You get them from the AI companies, and you pay those companies for what you use. CollabRater does not pay for your cloud storage. You choose it yourself, and if it costs anything, you pay that company.
 Keys come from the AI companies, not from us. Your key is an agreement between you and that company. You choose the AI companies and you pay them directly, under their prices and rules. CollabRater does not sell AI, does not set those prices, and does not track or pay those charges. Prices can change at any time.
@@ -40,7 +40,7 @@ CollabRater is for adults only. When you register, you confirm that you are 18 o
 ## What stays on your device
 Your chats, private conversations, bots, documents, projects and AI keys are stored on your own device, locked. B² does not keep a permanent copy of ordinary conversations or files. If you make a backup, you choose where to keep it.
 ## What we keep
-We may keep what is needed to run the service: your email address, language, sign-up date, that you are an adult, the names of your signed-in devices, how much of the free plan you used as numbers only, your plan and its payment reference, and which version of these terms you agreed to and when. If you pay, the payment company keeps your card number. We never see or store it.
+We may keep what is needed to run the service: your email address, language, sign-up date, that you are an adult, the names of your signed-in devices, how much of the free plan you used as numbers only, your plan and its payment reference, and which version of these terms you agreed to and when. If you pay, the payment company keeps your card number. We never see or store it. We also keep a list of your payments with the date, the amount and the store, so you can see your billing history.
 ## What happens to your messages
 With your own keys, your messages go straight from your device to those AI companies. One of them does the safety check. A private conversation goes only to that one AI. If a built-in free AI is in the chat, the message passes through our service and is not stored. Before a web link under an answer opens, CollabRater asks Cloudflare whether it is an adult site. Cloudflare gets the site’s name and your internet address, nothing else.
 ## The AI companies

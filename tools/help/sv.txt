@@ -468,6 +468,8 @@ Betalabonnemanget har ingen tidsgräns och inget dagligt tak på 20 meddelanden.
 Betalabonnemanget förnyas av sig självt varje månad, genom butiken där du betalade. Öppna Inställningar och sedan Abonnemang för att se datumet. Där står när abonnemanget förnyas, eller när det slutar om du har sagt upp det.
 Om en betalning inte går igenom säger CollabRater det till dig. Öppna Abonnemang och tryck på ”Säg upp, byt kort eller se kvitton”. Butikens egen sida öppnas, och där kan du byta kort eller säga upp. CollabRater ser aldrig ditt kortnummer. När du har bytt kort kan det dröja en stund innan butiken försöker igen.
 Ett abonnemang ändras där det köptes. Saknas knappen, öppna CollabRater på en enhet med den butiken. Om du betalade på vår webbplats, logga in där.
+Tryck på ”Betalningshistorik” där för att se vad du har betalat. Listan visar varje betalning med datum och butik, och beloppet när butiken berättar det för oss. En betalning som inte gick igenom finns också med. Skatt, återbetalningar och kvitton finns på butikens egen sida.
+Om du betalar genom en appbutik är det butiken som debiterar dig, inte CollabRater. Butiken hanterar tvister om betalningar, och CollabRater har ingen kontroll över dem. Kontakta butiken.
 ## Säg upp
 Säg upp i butiken där du betalade. Du behåller betalabonnemanget tills månaden är slut. Butikens betalningar stoppas inte av att du tar bort ditt CollabRater-konto, så säg upp där först.
 

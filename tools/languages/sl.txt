@@ -751,6 +751,11 @@
 764|Plačano prek: {store}
 765|Prekliči, zamenjaj kartico ali si oglej račune
 766|Zadnje plačilo ni uspelo. Preveri kartico ali jo zamenjaj, da se bo plačljivi paket lahko nadaljeval.
+767|Zgodovina plačil
+768|Plačil še ni.
+769|Ni plačano
+770|Davek, vračila in računi so na strani same trgovine.
+771|Če plačuješ prek trgovine z aplikacijami, ti denar zaračuna trgovina, ne CollabRater. Spore glede plačil rešuje trgovina in CollabRater nanje nima vpliva. Obrni se na trgovino.
 1001|Tvoja koda za CollabRater
 1002|Tvoja koda za CollabRater je {code}\n\nVelja {minutes} minut. Ne deli je z nikomer.\n\nČe kode nisi zahteval, prezri to sporočilo.
 1003|Prijava v CollabRater

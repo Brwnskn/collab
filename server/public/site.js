@@ -62,7 +62,21 @@ function accountWords() {
   }
 }
 
+// Every payment on a line of its own: the day, the amount, the store, and whether it failed.
+let bills = null;
+function showBills() {
+  $('billList').hidden = !bills;
+  if (!bills) return;
+  const line = (words) => Object.assign(document.createElement('p'), { textContent: words });
+  const amount = (b) => (b.millis === null ? null : (b.millis / 1000).toLocaleString(tag(), { style: 'currency', currency: b.currency }));
+  $('billList').replaceChildren(
+    ...(bills.length ? bills.map((b) => line([dateWords(b.at), amount(b), STORES[b.store] ?? b.store, b.failed && T('billNotPaid')].filter(Boolean).join(' · '))) : [line(T('billNone'))]),
+    line(T('billStore')), line(T('billNote')));
+}
+
 async function account() {
+  bills = null;
+  showBills();
   me = await call('GET', '/v1/me');
   const paid = me.plan === 'paid';
   // A plan that is unpaid or paused, in any store, comes first. Until it is settled there is nothing else to buy.
@@ -81,7 +95,7 @@ function months() {
   $('month').replaceChildren(...Array.from({ length: 12 }, (_, i) => new Option(new Date(2000, i, 1).toLocaleDateString(tag(), { month: 'long' }), i + 1)));
   if (picked) $('month').value = picked;
 }
-document.addEventListener('language', () => { months(); accountWords(); $('remove').dataset.sure = ''; });
+document.addEventListener('language', () => { months(); accountWords(); showBills(); $('remove').dataset.sure = ''; });
 document.querySelectorAll('[data-go]').forEach((button) => button.addEventListener('click', () => {
   if (button.closest('#welcome')) signup = null;
   show(button.dataset.go);
@@ -113,6 +127,7 @@ onSubmit('codeForm', async () => {
 });
 onClick('pay', async () => { location.assign((await call('POST', '/v1/billing/checkout', {})).url); });
 onClick('manage', async () => { location.assign((await call('POST', '/v1/billing/manage', {})).url); });
+onClick('bills', async () => { bills = bills ? null : (await call('GET', '/v1/billing/history')).payments; showBills(); });
 onClick('unblock', async () => {
   const result = await call('POST', '/v1/unblock', { ticket });
   if (result.url) { location.assign(result.url); return; }

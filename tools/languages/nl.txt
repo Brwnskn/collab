@@ -755,6 +755,11 @@
 764|Betaald via: {store}
 765|Opzeggen, kaart wijzigen of bonnen bekijken
 766|Je laatste betaling is niet gelukt. Controleer je kaart of wijzig die, zodat je betaalde abonnement door kan gaan.
+767|Betalingsgeschiedenis
+768|Nog geen betalingen.
+769|Niet betaald
+770|Belasting, terugbetalingen en bonnen staan op de eigen pagina van de winkel.
+771|Als je via een appwinkel betaalt, schrijft de winkel het geld af, niet CollabRater. De winkel behandelt geschillen over betalingen en CollabRater heeft daar geen invloed op. Neem contact op met de winkel.
 1001|Je CollabRater-code
 1002|Je CollabRater-code is {code}\n\nHij werkt {minutes} minuten. Deel hem met niemand.\n\nHeb je deze code niet gevraagd, negeer dan deze e-mail.
 1003|Inloggen bij CollabRater

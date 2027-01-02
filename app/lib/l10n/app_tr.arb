@@ -742,5 +742,10 @@
   "endsOn": "Bitiş tarihi: {date}.",
   "paidWith": "Ödeme yeri: {store}",
   "managePlan": "İptal et, kart değiştir veya makbuzları gör",
-  "payProblem": "Son ödemen gerçekleşmedi. Ücretli planının sürmesi için kartını kontrol et veya değiştir."
+  "payProblem": "Son ödemen gerçekleşmedi. Ücretli planının sürmesi için kartını kontrol et veya değiştir.",
+  "billHistory": "Ödeme geçmişi",
+  "billNone": "Henüz ödeme yok.",
+  "billNotPaid": "Ödenmedi",
+  "billNote": "Vergi, iadeler ve makbuzlar mağazanın kendi sayfasındadır.",
+  "billStore": "Bir uygulama mağazası üzerinden ödersen ücreti CollabRater değil, mağaza tahsil eder. Ödeme anlaşmazlıklarıyla mağaza ilgilenir ve CollabRater’ın bunlar üzerinde hiçbir kontrolü yoktur. Lütfen mağazayla iletişime geç."
 }

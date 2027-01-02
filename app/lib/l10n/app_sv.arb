@@ -742,5 +742,10 @@
   "endsOn": "Slutar den {date}.",
   "paidWith": "Betalt via: {store}",
   "managePlan": "Säg upp, byt kort eller se kvitton",
-  "payProblem": "Din senaste betalning gick inte igenom. Kontrollera ditt kort eller byt det, så att betalabonnemanget kan fortsätta."
+  "payProblem": "Din senaste betalning gick inte igenom. Kontrollera ditt kort eller byt det, så att betalabonnemanget kan fortsätta.",
+  "billHistory": "Betalningshistorik",
+  "billNone": "Inga betalningar än.",
+  "billNotPaid": "Inte betald",
+  "billNote": "Skatt, återbetalningar och kvitton finns på butikens egen sida.",
+  "billStore": "Om du betalar genom en appbutik är det butiken som debiterar dig, inte CollabRater. Butiken hanterar tvister om betalningar, och CollabRater har ingen kontroll över dem. Kontakta butiken."
 }

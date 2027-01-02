@@ -467,6 +467,8 @@ Il-pjan imħallas m’għandux limitu ta’ ħin, u m’għandux il-limitu ta’
 Il-pjan imħallas jiġġedded waħdu kull xahar, permezz tal-ħanut li ħallast minnu. Biex tara d-data, iftaħ Settings, imbagħad Pjanijiet. Hemm miktub meta jiġġedded il-pjan, jew meta jispiċċa jekk ikkanċellajtu.
 Jekk ħlas ma jgħaddix, CollabRater jgħidlek. Iftaħ Pjanijiet u agħfas “Ikkanċella, ibdel il-karta jew ara l-irċevuti”. Tinfetaħ il-paġna tal-ħanut stess, u hemm tista’ tibdel il-karta jew tikkanċella. CollabRater qatt ma jara n-numru tal-karta tiegħek. Wara li tibdel il-karta, jista’ jgħaddi ftit ħin qabel il-ħanut jerġa’ jipprova.
 Pjan jinbidel fejn inxtara. Jekk il-buttuna mhix hemm, iftaħ CollabRater fuq apparat li għandu dak il-ħanut. Jekk ħallast fuq is-sit tagħna, idħol hemm.
+Biex tara x’ħallast, agħfas “Storja tal-ħlasijiet” hemm. Il-lista turi kull ħlas bid-data u l-ħanut, u l-ammont meta l-ħanut jgħidulna. Ħlas li ma għaddiex jidher ukoll. It-taxxa, ir-rifużjonijiet u l-irċevuti jinsabu fuq il-paġna tal-ħanut stess.
+Jekk tħallas permezz ta’ ħanut tal-apps, iżommlok il-flus il-ħanut, mhux CollabRater. Il-ħanut jieħu ħsieb it-tilwim dwar il-ħlasijiet, u CollabRater m’għandu l-ebda kontroll fuqu. Jekk jogħġbok ikkuntattja lill-ħanut.
 ## Ikkanċella
 Ikkanċella fil-ħanut li tħallas minnu. Il-pjan imħallas jibqa’ tiegħek sal-aħħar tax-xahar. Li tħassar il-kont ta’ CollabRater ma jwaqqafx il-ħlasijiet tal-ħanut, għalhekk l-ewwel ikkanċella hemm.
 

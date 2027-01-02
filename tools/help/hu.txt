@@ -468,6 +468,8 @@ A fizetős csomagban nincs időkorlát, és nincs napi 20 üzenetes korlát. Az 
 A fizetős csomag minden hónapban magától megújul azon a bolton keresztül, ahol fizettél. A dátumhoz nyisd meg ezt: Beállítások, majd ezt: Csomagok. Ott látod, mikor újul meg a csomag, vagy mikor ér véget, ha lemondtad.
 Ha egy fizetés nem sikerül, a CollabRater szól. Nyisd meg ezt: Csomagok, és koppints erre: „Lemondás, kártyacsere vagy nyugták”. Megnyílik a bolt saját oldala, ahol kártyát cserélhetsz vagy lemondhatod a csomagot. A CollabRater soha nem látja a kártyád számát. Kártyacsere után eltarthat egy ideig, amíg a bolt újra próbálkozik.
 A csomagot ott lehet módosítani, ahol vetted. Ha nincs ott a gomb, nyisd meg a CollabRatert egy olyan eszközön, amelyen az a bolt elérhető. Ha a weboldalunkon fizettél, ott jelentkezz be.
+Hogy lásd, mit fizettél eddig, koppints ott erre: „Fizetési előzmények”. A lista minden fizetést mutat a dátummal és a bolttal, az összeget pedig akkor, ha a bolt közli velünk. A sikertelen fizetés is szerepel benne. Az adó, a visszatérítések és a nyugták a bolt saját oldalán vannak.
+Ha alkalmazásbolton keresztül fizetsz, a bolt terheli meg a kártyádat, nem a CollabRater. A számlázási vitákat a bolt kezeli, a CollabRaternek nincs ráhatása ezekre. Kérjük, fordulj a bolthoz.
 ## Lemondás
 Abban a boltban mondd le, amelyen keresztül fizetsz. A fizetős csomag a hónap végéig megmarad. A CollabRater-fiók törlése nem állítja le a bolt terheléseit, ezért előbb ott mondd le.
 

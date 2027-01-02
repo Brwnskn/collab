@@ -468,6 +468,8 @@ El plan de pago no tiene límite de tiempo ni tope de 20 mensajes al día. Abre 
 El plan de pago se renueva solo cada mes, a través de la tienda donde pagaste. Para ver la fecha, abre Ajustes y luego Planes. Ahí dice cuándo se renueva el plan, o cuándo termina si lo cancelaste.
 Si un pago no se completa, CollabRater te avisa. Abre Planes y toca «Cancelar, cambiar la tarjeta o ver los recibos». Se abre la página de la propia tienda, y allí puedes cambiar la tarjeta o cancelar. CollabRater nunca ve el número de tu tarjeta. Después de cambiarla, la tienda puede tardar un poco en volver a intentarlo.
 Un plan se cambia donde se compró. Si no ves el botón, abre CollabRater en un dispositivo con esa tienda. Si pagaste en nuestro sitio web, inicia sesión allí.
+Para ver lo que has pagado, toca allí «Historial de pagos». La lista muestra cada pago con su fecha y su tienda, y el importe cuando la tienda nos lo dice. También aparece un pago que no se completó. Los impuestos, los reembolsos y los recibos están en la página de la propia tienda.
+Si pagas a través de una tienda de aplicaciones, te cobra la tienda, no CollabRater. La tienda se ocupa de las disputas de cobro, y CollabRater no tiene control sobre ellas. Ponte en contacto con la tienda.
 ## Cancelar
 Cancela en la tienda donde pagaste. Conservas el plan de pago hasta que termine el mes. Eliminar tu cuenta de CollabRater no detiene los pagos de la tienda, así que cancela primero allí.
 

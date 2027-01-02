@@ -267,7 +267,25 @@ export function createApp({
     if (sub.status === 'problem') {
       await all('INSERT INTO failed_renewals (source, external_id, account_id, since) VALUES (?, ?, ?, ?) ON CONFLICT (source, external_id) DO NOTHING',
         source, sub.externalId, accountId, clock());
+      // Only a renewal: a first payment that failed bought nothing.
+      const failure = await one(
+        `SELECT f.since FROM failed_renewals f JOIN subscriptions s ON s.source = f.source AND s.external_id = f.external_id
+         WHERE f.source = ? AND f.external_id = ? AND s.paid_until > 0`, source, sub.externalId);
+      if (failure) await keepPayment(source, accountId, { id: `failed:${sub.externalId}:${failure.since}`, at: failure.since }, true);
     } else await all('DELETE FROM failed_renewals WHERE source = ? AND external_id = ?', source, sub.externalId);
+    if (sub.payment) await keepPayment(source, accountId, sub.payment);
+  }
+
+  // One line in the billing history. The same payment is written down once, however often the store tells of it.
+  const keepPayment = (source, accountId, p, failed = false) => all(
+    'INSERT INTO payments (source, payment_id, account_id, at, failed, millis, currency) VALUES (?, ?, ?, ?, ?, ?, ?) ON CONFLICT (source, payment_id) DO NOTHING',
+    source, p.id, accountId, p.at ?? clock(), failed ? 1 : 0, p.millis ?? null, p.currency ?? null);
+
+  // What the user paid, newest first. Ten years of months.
+  async function history(request) {
+    const me = await signedIn(request);
+    const rows = await all('SELECT source, at, failed, millis, currency FROM payments WHERE account_id = ? ORDER BY at DESC, failed LIMIT 120', me.account_id);
+    return { payments: rows.map((r) => ({ store: r.source, at: r.at, failed: Boolean(r.failed), millis: r.millis, currency: r.currency })) };
   }
 
   const paidRow = (accountId) => one(
@@ -460,7 +478,7 @@ export function createApp({
       unusedSince === null
         ? db.prepare('DELETE FROM accounts WHERE id = ? RETURNING id').bind(accountId)
         : db.prepare('DELETE FROM accounts WHERE id = ? AND last_seen <= ? AND warned_at IS NOT NULL RETURNING id').bind(accountId, unusedSince),
-      ...['sessions', 'subscriptions', 'failed_renewals', 'agreements', 'usage', 'turns', 'alerts'].map((table) =>
+      ...['sessions', 'subscriptions', 'failed_renewals', 'payments', 'agreements', 'usage', 'turns', 'alerts'].map((table) =>
         db.prepare(`DELETE FROM ${table} WHERE account_id = ?1 AND ${gone}`).bind(accountId)),
       db.prepare(`DELETE FROM reports WHERE (account_id = ?1 OR reporter_id = ?1) AND ${gone}`).bind(accountId),
       db.prepare(`DELETE FROM codes WHERE email = ?2 AND ${gone}`).bind(accountId, email),
@@ -871,6 +889,7 @@ export function createApp({
     'POST /v1/leave': leave,
     'POST /v1/billing/checkout': checkout,
     'POST /v1/billing/manage': manage,
+    'GET /v1/billing/history': history,
     'POST /v1/billing/stripe-news': stripeNews,
     'POST /v1/billing/store': storePurchase,
     'POST /v1/billing/store-start': storeStart,

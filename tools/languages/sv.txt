@@ -751,6 +751,11 @@
 764|Betalt via: {store}
 765|Säg upp, byt kort eller se kvitton
 766|Din senaste betalning gick inte igenom. Kontrollera ditt kort eller byt det, så att betalabonnemanget kan fortsätta.
+767|Betalningshistorik
+768|Inga betalningar än.
+769|Inte betald
+770|Skatt, återbetalningar och kvitton finns på butikens egen sida.
+771|Om du betalar genom en appbutik är det butiken som debiterar dig, inte CollabRater. Butiken hanterar tvister om betalningar, och CollabRater har ingen kontroll över dem. Kontakta butiken.
 1001|Din CollabRater-kod
 1002|Din CollabRater-kod är {code}\n\nDen fungerar i {minutes} minuter. Dela den inte med någon.\n\nOm du inte bad om koden kan du bortse från mejlet.
 1003|Inloggning i CollabRater

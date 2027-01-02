@@ -751,6 +751,11 @@
 764|Betalt gennem: {store}
 765|Opsig, skift kort eller se kvitteringer
 766|Din sidste betaling gik ikke igennem. Tjek dit kort, eller skift det, så dit betalte abonnement kan fortsætte.
+767|Betalingshistorik
+768|Ingen betalinger endnu.
+769|Ikke betalt
+770|Moms, tilbagebetalinger og kvitteringer findes på butikkens egen side.
+771|Hvis du betaler gennem en app-butik, er det butikken, der opkræver pengene, ikke CollabRater. Butikken behandler uenigheder om betaling, og CollabRater har ingen kontrol over dem. Kontakt venligst butikken.
 1001|Din CollabRater-kode
 1002|Din CollabRater-kode er {code}\n\nDen virker i {minutes} minutter. Del den ikke med nogen.\n\nHvis du ikke har bedt om koden, kan du se bort fra denne e-mail.
 1003|Login til CollabRater

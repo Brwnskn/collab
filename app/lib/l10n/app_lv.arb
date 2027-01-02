@@ -742,5 +742,10 @@
   "endsOn": "Beigsies {date}.",
   "paidWith": "Samaksāts caur: {store}",
   "managePlan": "Atcelt, mainīt karti vai skatīt čekus",
-  "payProblem": "Pēdējais maksājums neizdevās. Pārbaudi vai nomaini karti, lai maksas plāns turpinātos."
+  "payProblem": "Pēdējais maksājums neizdevās. Pārbaudi vai nomaini karti, lai maksas plāns turpinātos.",
+  "billHistory": "Maksājumu vēsture",
+  "billNone": "Maksājumu vēl nav.",
+  "billNotPaid": "Nav samaksāts",
+  "billNote": "Nodokļi, atmaksas un čeki ir paša veikala lapā.",
+  "billStore": "Ja maksā caur lietotņu veikalu, naudu iekasē veikals, nevis CollabRater. Strīdus par maksājumiem risina veikals, un CollabRater tos nevar ietekmēt. Lūdzu, sazinies ar veikalu."
 }

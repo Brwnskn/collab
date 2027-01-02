@@ -467,6 +467,8 @@ Níl teorainn ama ar an bplean íoctha, agus níl uasmhéid 20 teachtaireacht sa
 Athnuaitear an plean íoctha leis féin gach mí, tríd an siopa inar íoc tú. Chun an dáta a fheiceáil, oscail Socruithe, ansin Pleananna. Deir sé ansin cathain a athnuaitear an plean, nó cathain a chríochnaíonn sé má chealaigh tú é.
 Mura n-éiríonn le híocaíocht, insíonn CollabRater duit é. Oscail Pleananna agus tapáil “Cealaigh, athraigh cárta nó féach ar admhálacha”. Osclaítear leathanach an tsiopa féin, agus is féidir leat an cárta a athrú nó cealú ansin. Ní fheiceann CollabRater uimhir do chárta riamh. Tar éis duit an cárta a athrú, seans go dtógfaidh sé tamall sula dtriailfidh an siopa arís.
 Athraítear plean san áit ar ceannaíodh é. Mura bhfuil an cnaipe ann, oscail CollabRater ar ghléas a bhfuil an siopa sin air. Má d’íoc tú ar ár suíomh gréasáin, sínigh isteach ansin.
+Chun a fheiceáil cad a d’íoc tú, tapáil “Stair íocaíochtaí” ansin. Taispeánann an liosta gach íocaíocht lena dáta agus a siopa, agus an méid nuair a insíonn an siopa dúinn é. Bíonn íocaíocht nár éirigh léi ann freisin. Tá cáin, aisíocaíochtaí agus admhálacha ar leathanach an tsiopa féin.
+Má íocann tú trí shiopa aipeanna, is é an siopa a ghearrann an táille ort, ní CollabRater. Is é an siopa a láimhseálann díospóidí billeála, agus níl aon smacht ag CollabRater orthu. Déan teagmháil leis an siopa, le do thoil.
 ## Cealaigh
 Cealaigh sa siopa ina n-íocann tú. Is leat an plean íoctha go deireadh na míosa. Ní stopann scriosadh do chuntais CollabRater íocaíochtaí an tsiopa, mar sin cealaigh ansin ar dtús.
 

@@ -1376,5 +1376,10 @@
     }
   },
   "managePlan": "Cancel, change card or see receipts",
-  "payProblem": "Your last payment did not go through. Check your card or change it, so your paid plan can go on."
+  "payProblem": "Your last payment did not go through. Check your card or change it, so your paid plan can go on.",
+  "billHistory": "Billing history",
+  "billNone": "No payments yet.",
+  "billNotPaid": "Not paid",
+  "billNote": "Tax, refunds and receipts are on the store’s own page.",
+  "billStore": "If you pay through an app store, the store charges you, not CollabRater. The store handles billing disputes, and CollabRater has no control over them. Please contact the store."
 }

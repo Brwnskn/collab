@@ -468,6 +468,8 @@ Maksullisessa tilauksessa ei ole aikarajaa eikä 20 viestin päivärajaa. Katso 
 Maksullinen tilaus uusiutuu itsestään joka kuukausi sen kaupan kautta, jossa maksoit. Näet päivän, kun avaat Asetukset ja sitten Tilaukset. Siinä lukee, milloin tilaus uusiutuu tai milloin se päättyy, jos olet perunut sen.
 Jos maksu ei mene läpi, CollabRater kertoo siitä. Avaa Tilaukset ja napauta ”Peruuta, vaihda kortti tai katso kuitit”. Kaupan oma sivu aukeaa, ja siellä voit vaihtaa kortin tai perua tilauksen. CollabRater ei koskaan näe korttisi numeroa. Kortin vaihdon jälkeen voi kestää hetki, ennen kuin kauppa yrittää uudelleen.
 Tilausta muutetaan siellä, mistä se ostettiin. Jos painiketta ei ole, avaa CollabRater laitteella, jossa on se kauppa. Jos maksoit verkkosivustollamme, kirjaudu sisään siellä.
+Näet maksamasi maksut, kun napautat siellä ”Maksuhistoria”. Luettelossa on jokaisen maksun päivä ja kauppa sekä summa, kun kauppa kertoo sen meille. Myös epäonnistunut maksu näkyy siinä. Verot, palautukset ja kuitit ovat kaupan omalla sivulla.
+Jos maksat sovelluskaupan kautta, veloituksen tekee kauppa, ei CollabRater. Kauppa käsittelee laskutusta koskevat riidat, eikä CollabRater voi vaikuttaa niihin. Ota yhteyttä kauppaan.
 ## Peru tilaus
 Peru tilaus kaupassa, jonka kautta maksat. Maksullinen tilaus on käytössäsi kuukauden loppuun. CollabRater-tilin poistaminen ei lopeta kaupan veloituksia, joten peru ensin siellä.
 

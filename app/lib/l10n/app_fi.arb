@@ -742,5 +742,10 @@
   "endsOn": "Päättyy {date}.",
   "paidWith": "Maksettu: {store}",
   "managePlan": "Peruuta, vaihda kortti tai katso kuitit",
-  "payProblem": "Viimeisin maksusi ei mennyt läpi. Tarkista kortti tai vaihda se, jotta maksullinen tilauksesi voi jatkua."
+  "payProblem": "Viimeisin maksusi ei mennyt läpi. Tarkista kortti tai vaihda se, jotta maksullinen tilauksesi voi jatkua.",
+  "billHistory": "Maksuhistoria",
+  "billNone": "Ei vielä maksuja.",
+  "billNotPaid": "Ei maksettu",
+  "billNote": "Verot, palautukset ja kuitit ovat kaupan omalla sivulla.",
+  "billStore": "Jos maksat sovelluskaupan kautta, veloituksen tekee kauppa, ei CollabRater. Kauppa käsittelee laskutusta koskevat riidat, eikä CollabRater voi vaikuttaa niihin. Ota yhteyttä kauppaan."
 }

@@ -742,5 +742,10 @@
   "endsOn": "Baigiasi {date}.",
   "paidWith": "Sumokėta per: {store}",
   "managePlan": "Atšaukti, pakeisti kortelę ar peržiūrėti kvitus",
-  "payProblem": "Paskutinis mokėjimas nepavyko. Patikrink kortelę arba ją pakeisk, kad mokamas planas galėtų tęstis."
+  "payProblem": "Paskutinis mokėjimas nepavyko. Patikrink kortelę arba ją pakeisk, kad mokamas planas galėtų tęstis.",
+  "billHistory": "Mokėjimų istorija",
+  "billNone": "Mokėjimų dar nėra.",
+  "billNotPaid": "Neapmokėta",
+  "billNote": "Mokesčiai, grąžinti pinigai ir kvitai yra pačios parduotuvės puslapyje.",
+  "billStore": "Jei moki per programėlių parduotuvę, pinigus nuskaito parduotuvė, o ne CollabRater. Ginčus dėl mokėjimų sprendžia parduotuvė, ir CollabRater jų nekontroliuoja. Kreipkis į parduotuvę."
 }

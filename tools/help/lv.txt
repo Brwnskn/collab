@@ -468,6 +468,8 @@ Maksas plānā nav laika ierobežojuma un nav 20 ziņu dienas robežas. Lai redz
 Maksas plāns katru mēnesi atjaunojas pats caur veikalu, kurā samaksāji. Lai redzētu datumu, atver Iestatījumi, tad Plāni. Tur rakstīts, kad plāns atjaunosies vai kad tas beigsies, ja to atcēli.
 Ja maksājums neizdodas, CollabRater tev to pasaka. Atver Plāni un pieskaries “Atcelt, mainīt karti vai skatīt čekus”. Atveras paša veikala lapa, kur vari nomainīt karti vai atcelt plānu. CollabRater nekad neredz tavas kartes numuru. Pēc kartes maiņas var paiet kāds laiks, līdz veikals mēģina vēlreiz.
 Plānu maina tur, kur tas nopirkts. Ja pogas nav, atver CollabRater ierīcē, kurā ir tas veikals. Ja maksāji mūsu vietnē, pieraksties tur.
+Lai redzētu, ko esi samaksājis, pieskaries tur “Maksājumu vēsture”. Sarakstā ir katra maksājuma datums un veikals, kā arī summa, ja veikals mums to paziņo. Tur ir arī neizdevies maksājums. Nodokļi, atmaksas un čeki ir paša veikala lapā.
+Ja maksā caur lietotņu veikalu, naudu iekasē veikals, nevis CollabRater. Strīdus par maksājumiem risina veikals, un CollabRater tos nevar ietekmēt. Lūdzu, sazinies ar veikalu.
 ## Atcel plānu
 Atcel to veikalā, caur kuru maksā. Maksas plāns tev paliek līdz mēneša beigām. CollabRater konta dzēšana neaptur maksājumus veikalā, tāpēc vispirms atcel tur.
 

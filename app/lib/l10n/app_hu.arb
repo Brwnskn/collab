@@ -742,5 +742,10 @@
   "endsOn": "Véget ér ekkor: {date}.",
   "paidWith": "Fizetés helye: {store}",
   "managePlan": "Lemondás, kártyacsere vagy nyugták",
-  "payProblem": "A legutóbbi fizetésed nem sikerült. Ellenőrizd vagy cseréld le a kártyádat, hogy a fizetős csomagod folytatódhasson."
+  "payProblem": "A legutóbbi fizetésed nem sikerült. Ellenőrizd vagy cseréld le a kártyádat, hogy a fizetős csomagod folytatódhasson.",
+  "billHistory": "Fizetési előzmények",
+  "billNone": "Még nincs fizetés.",
+  "billNotPaid": "Nincs kifizetve",
+  "billNote": "Az adó, a visszatérítések és a nyugták a bolt saját oldalán vannak.",
+  "billStore": "Ha alkalmazásbolton keresztül fizetsz, a bolt terheli meg a kártyádat, nem a CollabRater. A számlázási vitákat a bolt kezeli, a CollabRaternek nincs ráhatása ezekre. Kérjük, fordulj a bolthoz."
 }

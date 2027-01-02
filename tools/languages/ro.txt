@@ -751,6 +751,11 @@
 764|Plătit prin: {store}
 765|Anulează, schimbă cardul sau vezi chitanțele
 766|Ultima ta plată nu a reușit. Verifică-ți cardul sau schimbă-l, ca abonamentul plătit să continue.
+767|Istoricul plăților
+768|Nu există încă plăți.
+769|Neplătit
+770|Taxele, rambursările și chitanțele sunt pe pagina magazinului.
+771|Dacă plătești printr-un magazin de aplicații, magazinul îți ia banii, nu CollabRater. Magazinul se ocupă de disputele privind plățile, iar CollabRater nu are niciun control asupra lor. Te rugăm să contactezi magazinul.
 1001|Codul tău CollabRater
 1002|Codul tău CollabRater este {code}\n\nEste valabil {minutes} minute. Nu îl da nimănui.\n\nDacă nu ai cerut acest cod, ignoră acest e-mail.
 1003|Conectare la CollabRater

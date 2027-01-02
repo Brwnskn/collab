@@ -5,7 +5,7 @@ import 'dart:math' show min;
 
 import 'package:file_selector/file_selector.dart';
 import 'package:flutter/material.dart';
-import 'package:intl/intl.dart' show DateFormat;
+import 'package:intl/intl.dart' show DateFormat, NumberFormat;
 
 import 'agreements.dart';
 import 'ai.dart';
@@ -750,6 +750,78 @@ class PlanFacts extends StatelessWidget {
       );
 }
 
+/// Opens what this person has paid. It is there for former members too.
+class BillingButton extends StatelessWidget {
+  const BillingButton(this.w, {super.key});
+  final Workspace w;
+
+  @override
+  Widget build(BuildContext context) {
+    final t = T.of(context), pay = w.pay;
+    if (!w.selling || pay == null || pay.token() == null) return const SizedBox.shrink();
+    return OutlinedButton.icon(
+      key: const Key('billHistory'),
+      onPressed: () => showPanel<void>(context, t.billHistory, (_) => BillingHistory(pay)),
+      icon: const Icon(Icons.receipt_long_outlined),
+      label: Text(t.billHistory),
+    );
+  }
+}
+
+class BillingHistory extends StatefulWidget {
+  const BillingHistory(this.pay, {super.key});
+  final Pay pay;
+  @override
+  State<BillingHistory> createState() => _BillingHistoryState();
+}
+
+class _BillingHistoryState extends State<BillingHistory> {
+  /// Whose history this is. If somebody else signs in, nothing of it shows any more.
+  late final String? _who = widget.pay.token();
+  late Future<List<Payment>> _found = _get();
+
+  Future<List<Payment>> _get() async {
+    final who = _who;
+    return who == null ? const [] : await widget.pay.api.payments(who);
+  }
+
+  String? _amount(BuildContext context, Payment p) => p.millis == null || p.currency == null
+      ? null
+      : NumberFormat.simpleCurrency(locale: dateLanguage(context), name: p.currency).format(p.millis! / 1000);
+
+  @override
+  Widget build(BuildContext context) {
+    final t = T.of(context);
+    return FutureBuilder<List<Payment>>(
+      future: _found,
+      builder: (context, got) {
+        if (got.connectionState != ConnectionState.done) return const LinearProgressIndicator();
+        if (got.hasError) {
+          return Gap([
+            Semantics(liveRegion: true, child: Text(t.errOffline)),
+            OutlinedButton(key: const Key('billAgain'), onPressed: () => setState(() => _found = _get()), child: Text(t.tryAgain)),
+          ]);
+        }
+        final all = widget.pay.token() == _who ? got.data! : const <Payment>[];
+        final day = DateFormat.yMMMMd(dateLanguage(context));
+        return Gap([
+          if (all.isEmpty) Text(t.billNone),
+          for (final p in all)
+            ListTile(
+              contentPadding: EdgeInsets.zero,
+              leading: Icon(p.failed ? Icons.credit_card_off_outlined : Icons.check_circle_outline),
+              title: Text(day.format(p.at)),
+              subtitle: Text([storeNames[p.store] ?? p.store, if (p.failed) t.billNotPaid].join(' · ')),
+              trailing: switch (_amount(context, p)) { final a? => Text(a), _ => null },
+            ),
+          Text(t.billStore, key: const Key('billStore')),
+          Text(t.billNote, style: soft(context)),
+        ]);
+      },
+    );
+  }
+}
+
 class _Upgrade extends StatefulWidget {
   const _Upgrade(this.w);
   final Workspace w;
@@ -790,6 +862,7 @@ class _UpgradeState extends State<_Upgrade> {
         final buys = widget.w.practice || !((plan?.paid ?? false) || plan?.problem != null || plan?.unresolved != null);
         return Gap([
         PlanFacts(widget.w),
+        BillingButton(widget.w),
         Text(t.payFor),
         Table(columnWidths: const {0: FlexColumnWidth(1.2)}, children: [
           row('', t.free, t.priceMonth(price), head: true),

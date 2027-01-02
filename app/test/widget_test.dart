@@ -26,7 +26,7 @@ import 'package:collabrater/session.dart' as s;
 import 'package:collabrater/help.dart';
 import 'package:collabrater/help_words.dart';
 import 'package:collabrater/opening.dart';
-import 'package:collabrater/panels.dart' show PlanFacts, makeBackup, showKeys, showPicker;
+import 'package:collabrater/panels.dart' show BillingHistory, PlanFacts, makeBackup, showKeys, showPicker;
 import 'package:collabrater/pay.dart';
 import 'package:collabrater/picture.dart' show PictureOf, boundPictures;
 import 'package:collabrater/planner.dart' show awayReport, centsFrom;
@@ -108,6 +108,10 @@ class _PayApi extends PracticeApi {
     proofs.add(proof);
     return !old;
   }
+
+  @override
+  Future<List<Payment>> payments(String token) async => refuse == null ? paidSoFar : throw ApiError(refuse!);
+  List<Payment> paidSoFar = const [];
 
   bool old = false;
   @override
@@ -2507,6 +2511,43 @@ void main() {
         expect((pages, pay.news, pay.wentOut), (isEmpty, PayNews.none, false));
         pay.dispose();
       }
+    });
+
+    testWidgets('billing history shows every payment, a failed one too, and nothing of it to the next person', (tester) async {
+      final api = _PayApi()..refuse = 'offline';
+      var who = 'token-a';
+      final pay = Pay(api, () => who, onPaid: () async {});
+      addTearDown(pay.dispose);
+      Widget page(Key key) => MaterialApp(
+            key: key,
+            localizationsDelegates: AppLocalizations.localizationsDelegates,
+            supportedLocales: AppLocalizations.supportedLocales,
+            locale: const Locale('en'),
+            home: Scaffold(body: SingleChildScrollView(child: BillingHistory(pay))),
+          );
+      await tester.pumpWidget(page(const Key('a')));
+      await tester.pumpAndSettle();
+      expect(find.byKey(const Key('billAgain')), findsOneWidget);
+      api
+        ..refuse = null
+        ..paidSoFar = [
+          Payment('google', DateTime(2027, 2, 1), failed: true),
+          Payment('google', DateTime(2027, 1, 1), millis: 5490, currency: 'USD'),
+        ];
+      await tester.tap(find.byKey(const Key('billAgain')));
+      await tester.pumpAndSettle();
+      expect(find.text('January 1, 2027'), findsOneWidget);
+      expect(find.text(r'$5.49'), findsOneWidget);
+      expect(find.text('Google Play · Not paid'), findsOneWidget);
+      expect(find.byKey(const Key('billStore')), findsOneWidget);
+      who = 'token-b';
+      await tester.pumpWidget(page(const Key('a')));
+      await tester.pumpAndSettle();
+      expect(find.text(r'$5.49'), findsNothing);
+      api.paidSoFar = const [];
+      await tester.pumpWidget(page(const Key('b')));
+      await tester.pumpAndSettle();
+      expect(find.text('No payments yet.'), findsOneWidget);
     });
 
     testWidgets('a phone opens only its own store, and a computer opens every one', (tester) async {

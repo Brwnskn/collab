@@ -73,6 +73,20 @@ CREATE TABLE IF NOT EXISTS failed_renewals (
   PRIMARY KEY (source, external_id)
 );
 
+-- The billing history each user can see: paid and failed renewals. No card details, ever.
+-- millis is a thousandth of the money's main unit, so $5.00 is 5000. It is empty when the store does not say how much.
+CREATE TABLE IF NOT EXISTS payments (
+  source TEXT NOT NULL,
+  payment_id TEXT NOT NULL,
+  account_id TEXT NOT NULL,
+  at INTEGER NOT NULL,
+  failed INTEGER NOT NULL,
+  millis INTEGER,
+  currency TEXT,
+  PRIMARY KEY (source, payment_id)
+);
+CREATE INDEX IF NOT EXISTS payments_account ON payments (account_id, at);
+
 CREATE INDEX IF NOT EXISTS subscriptions_account ON subscriptions (account_id, paid_until);
 
 -- How much of the free plan each account has used. One row each, no history.

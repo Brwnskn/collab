@@ -747,6 +747,11 @@
 764|Ödeme yeri: {store}
 765|İptal et, kart değiştir veya makbuzları gör
 766|Son ödemen gerçekleşmedi. Ücretli planının sürmesi için kartını kontrol et veya değiştir.
+767|Ödeme geçmişi
+768|Henüz ödeme yok.
+769|Ödenmedi
+770|Vergi, iadeler ve makbuzlar mağazanın kendi sayfasındadır.
+771|Bir uygulama mağazası üzerinden ödersen ücreti CollabRater değil, mağaza tahsil eder. Ödeme anlaşmazlıklarıyla mağaza ilgilenir ve CollabRater’ın bunlar üzerinde hiçbir kontrolü yoktur. Lütfen mağazayla iletişime geç.
 1001|CollabRater kodun
 1002|CollabRater kodun: {code}\n\n{minutes} dakika geçerlidir. Kimseyle paylaşma.\n\nBu kodu sen istemediysen bu e-postayı dikkate alma.
 1003|CollabRater girişi

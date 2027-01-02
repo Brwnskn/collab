@@ -468,6 +468,8 @@ Plaćeni paket nema vremensko ograničenje ni dnevnu granicu od 20 poruka. Otvor
 Plaćeni paket obnavlja se sam svaki mjesec preko trgovine u kojoj plaćaš. Za datum otvori Postavke, zatim Paketi. Tamo piše kada se paket obnavlja ili kada završava ako ga otkažeš.
 Ako plaćanje ne prođe, CollabRater ti to kaže. Otvori Paketi i dodirni „Otkaži, promijeni karticu ili pogledaj račune“. Otvara se stranica same trgovine i ondje možeš promijeniti karticu ili otkazati. CollabRater nikada ne vidi broj tvoje kartice. Nakon promjene može proći neko vrijeme dok trgovina ne pokuša ponovno.
 Paket se mijenja ondje gdje je kupljen. Ako gumba nema, otvori CollabRater na uređaju s tom trgovinom. Ako plaćaš na našoj web-stranici, prijavi se ondje.
+Što je plaćeno vidiš kad ondje dodirneš „Povijest plaćanja“. Popis pokazuje svako plaćanje s datumom i trgovinom te iznos kad nam ga trgovina kaže. Tu je i plaćanje koje nije prošlo. Porez, povrati novca i računi nalaze se na stranici same trgovine.
+Ako plaćaš preko trgovine aplikacija, naplaćuje ti trgovina, a ne CollabRater. Sporove oko naplate rješava trgovina i CollabRater nema nadzor nad njima. Obrati se trgovini.
 ## Otkaži
 Otkaži u trgovini preko koje plaćaš. Plaćeni paket imaš do kraja mjeseca. Brisanje računa CollabRater ne zaustavlja plaćanja u trgovini, pa najprije otkaži ondje.
 

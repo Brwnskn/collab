@@ -755,6 +755,11 @@
 764|Pago através de: {store}
 765|Cancelar, mudar de cartão ou ver recibos
 766|O teu último pagamento não foi aceite. Verifica o teu cartão ou muda-o, para o plano pago poder continuar.
+767|Histórico de pagamentos
+768|Ainda não há pagamentos.
+769|Não pago
+770|Os impostos, os reembolsos e os recibos estão na página da própria loja.
+771|Se pagares através de uma loja de aplicações, quem te cobra é a loja, não o CollabRater. A loja trata das disputas de cobrança, e o CollabRater não tem controlo sobre elas. Contacta a loja.
 1001|O teu código CollabRater
 1002|O teu código CollabRater é {code}\n\nFunciona durante {minutes} minutos. Não o partilhes com ninguém.\n\nSe não pediste este código, ignora este e-mail.
 1003|Início de sessão no CollabRater

@@ -751,6 +751,11 @@
 764|Samaksāts caur: {store}
 765|Atcelt, mainīt karti vai skatīt čekus
 766|Pēdējais maksājums neizdevās. Pārbaudi vai nomaini karti, lai maksas plāns turpinātos.
+767|Maksājumu vēsture
+768|Maksājumu vēl nav.
+769|Nav samaksāts
+770|Nodokļi, atmaksas un čeki ir paša veikala lapā.
+771|Ja maksā caur lietotņu veikalu, naudu iekasē veikals, nevis CollabRater. Strīdus par maksājumiem risina veikals, un CollabRater tos nevar ietekmēt. Lūdzu, sazinies ar veikalu.
 1001|Tavs CollabRater kods
 1002|Tavs CollabRater kods ir {code}\n\nTas der {minutes} minūtes. Nedod to nevienam.\n\nJa neprasīji šo kodu, neņem vērā šo e-pastu.
 1003|Pieteikšanās CollabRater

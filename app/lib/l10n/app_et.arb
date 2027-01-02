@@ -742,5 +742,10 @@
   "endsOn": "Lõpeb {date}.",
   "paidWith": "Makstud: {store}",
   "managePlan": "Tühista, vaheta kaarti või vaata kviitungeid",
-  "payProblem": "Sinu viimane makse ei läinud läbi. Kontrolli kaarti või vaheta see välja, et tasuline pakett jätkuks."
+  "payProblem": "Sinu viimane makse ei läinud läbi. Kontrolli kaarti või vaheta see välja, et tasuline pakett jätkuks.",
+  "billHistory": "Maksete ajalugu",
+  "billNone": "Makseid veel ei ole.",
+  "billNotPaid": "Maksmata",
+  "billNote": "Maksud, tagasimaksed ja kviitungid on poe enda lehel.",
+  "billStore": "Kui maksad rakenduste poe kaudu, võtab raha pood, mitte CollabRater. Arveldusvaidlusi lahendab pood ja CollabRateril ei ole nende üle kontrolli. Palun võta ühendust poega."
 }

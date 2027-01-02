@@ -742,5 +742,10 @@
   "endsOn": "Končí {date}.",
   "paidWith": "Placeno přes: {store}",
   "managePlan": "Zrušit, změnit kartu nebo zobrazit účtenky",
-  "payProblem": "Poslední platba neprošla. Zkontroluj kartu nebo ji změň, aby tvůj placený tarif mohl pokračovat."
+  "payProblem": "Poslední platba neprošla. Zkontroluj kartu nebo ji změň, aby tvůj placený tarif mohl pokračovat.",
+  "billHistory": "Historie plateb",
+  "billNone": "Zatím žádné platby.",
+  "billNotPaid": "Nezaplaceno",
+  "billNote": "Daň, vrácené peníze a účtenky jsou na stránce samotného obchodu.",
+  "billStore": "Pokud platíš přes obchod s aplikacemi, peníze ti účtuje obchod, ne CollabRater. Spory o platby řeší obchod a CollabRater na ně nemá vliv. Obrať se prosím na obchod."
 }

@@ -742,5 +742,10 @@
   "endsOn": "Críochnaíonn sé ar {date}.",
   "paidWith": "Íoctha trí: {store}",
   "managePlan": "Cealaigh, athraigh cárta nó féach ar admhálacha",
-  "payProblem": "Níor éirigh leis an íocaíocht dheireanach uait. Seiceáil do chárta nó athraigh é, ionas go leanfaidh do phlean íoctha ar aghaidh."
+  "payProblem": "Níor éirigh leis an íocaíocht dheireanach uait. Seiceáil do chárta nó athraigh é, ionas go leanfaidh do phlean íoctha ar aghaidh.",
+  "billHistory": "Stair íocaíochtaí",
+  "billNone": "Níl aon íocaíocht ann fós.",
+  "billNotPaid": "Níor íocadh",
+  "billNote": "Tá cáin, aisíocaíochtaí agus admhálacha ar leathanach an tsiopa féin.",
+  "billStore": "Má íocann tú trí shiopa aipeanna, is é an siopa a ghearrann an táille ort, ní CollabRater. Is é an siopa a láimhseálann díospóidí billeála, agus níl aon smacht ag CollabRater orthu. Déan teagmháil leis an siopa, le do thoil."
 }

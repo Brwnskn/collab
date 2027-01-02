@@ -742,5 +742,10 @@
   "endsOn": "Endet am {date}.",
   "paidWith": "Bezahlt über: {store}",
   "managePlan": "Kündigen, Karte ändern oder Belege ansehen",
-  "payProblem": "Deine letzte Zahlung hat nicht geklappt. Prüfe oder ändere deine Karte, damit dein bezahlter Tarif weiterläuft."
+  "payProblem": "Deine letzte Zahlung hat nicht geklappt. Prüfe oder ändere deine Karte, damit dein bezahlter Tarif weiterläuft.",
+  "billHistory": "Zahlungsverlauf",
+  "billNone": "Noch keine Zahlungen.",
+  "billNotPaid": "Nicht bezahlt",
+  "billNote": "Steuer, Erstattungen und Belege findest du auf der Seite des Stores.",
+  "billStore": "Wenn du über einen App-Store bezahlst, bucht der Store das Geld ab, nicht CollabRater. Der Store ist für Streitfälle bei der Abrechnung zuständig, und CollabRater hat darauf keinen Einfluss. Bitte wende dich an den Store."
 }

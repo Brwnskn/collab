@@ -366,3 +366,33 @@ test('a purchase the store no longer knows stops being in the way after 60 days,
   await w.app.recheck();
   assert.equal((await w.plan(a)).unresolved, undefined);
 });
+
+test('billing history from the stores: one line for each month, with the amount where the store tells it', async () => {
+  const w = setup();
+  const list = async (who) => (await w.call('GET', '/v1/billing/history', null, who.token)).payments.map((p) => [p.store, p.failed, p.millis, p.currency]);
+  const a = await w.join('a@example.com');
+  const sale = (order) => { const s = w.googleSale(a.owner); Object.assign(s.lineItems[0], { latestSuccessfulOrderId: order }); s.lineItems[0].autoRenewingPlan.recurringPrice = { currencyCode: 'USD', units: '5', nanos: 490000000 }; return s; };
+  w.google[TOKEN] = sale('GPA.1');
+  await w.buy(a, 'google', TOKEN);
+  await w.googleNews(TOKEN);
+  w.now += 30 * DAY;
+  w.google[TOKEN].subscriptionState = 'SUBSCRIPTION_STATE_ON_HOLD';
+  await w.googleNews(TOKEN);
+  w.now += DAY;
+  w.google[TOKEN] = sale('GPA.1..0');
+  await w.googleNews(TOKEN);
+  assert.deepEqual(await list(a), [['google', false, 5490, 'USD'], ['google', true, null, null], ['google', false, 5490, 'USD']]);
+
+  const b = await w.join('b@example.com');
+  w.apple['300'] = w.appleSale(b.owner, { sale: { originalTransactionId: '300', transactionId: '301', purchaseDate: w.now, price: 4990, currency: 'EUR' } });
+  await w.buy(b, 'apple', '300');
+  await w.buy(b, 'apple', '300');
+  assert.deepEqual(await list(b), [['apple', false, 4990, 'EUR']]);
+
+  const c = await w.join('c@example.com');
+  const key = w.key(c.owner);
+  w.microsoft[key] = [w.microsoftSale()];
+  await w.buy(c, 'microsoft', key);
+  await w.buy(c, 'microsoft', key);
+  assert.deepEqual(await list(c), [['microsoft', false, null, null]]);
+});

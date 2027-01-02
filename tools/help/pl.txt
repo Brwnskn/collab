@@ -468,6 +468,8 @@ Płatny plan nie ma limitu czasu ani dziennego limitu 20 wiadomości. Otwórz Us
 Płatny plan odnawia się sam co miesiąc przez sklep, w którym płacisz. Aby zobaczyć datę, otwórz Ustawienia, potem Plany. Jest tam napisane, kiedy plan się odnowi albo kiedy się skończy, jeśli z niego zrezygnujesz.
 Jeśli płatność się nie powiedzie, CollabRater ci o tym powie. Otwórz Plany i stuknij „Anuluj, zmień kartę lub zobacz rachunki”. Otworzy się strona samego sklepu, gdzie możesz zmienić kartę lub zrezygnować. CollabRater nigdy nie widzi numeru twojej karty. Po zmianie karty może minąć trochę czasu, zanim sklep spróbuje ponownie.
 Plan zmienia się tam, gdzie został kupiony. Jeśli przycisku nie ma, otwórz CollabRater na urządzeniu z tym sklepem. Jeśli płacisz na naszej stronie, zaloguj się tam.
+Aby zobaczyć, co zostało zapłacone, stuknij tam „Historia płatności”. Lista pokazuje każdą płatność z datą i sklepem oraz kwotę, gdy sklep nam ją poda. Jest na niej też płatność, która się nie powiodła. Podatek, zwroty i rachunki są na stronie samego sklepu.
+Jeśli płacisz przez sklep z aplikacjami, opłatę pobiera sklep, a nie CollabRater. Sporami o płatności zajmuje się sklep i CollabRater nie ma na nie wpływu. Skontaktuj się ze sklepem.
 ## Rezygnacja
 Zrezygnuj w sklepie, przez który płacisz. Płatny plan masz do końca miesiąca. Usunięcie konta CollabRater nie zatrzymuje płatności w sklepie, więc najpierw zrezygnuj tam.
 

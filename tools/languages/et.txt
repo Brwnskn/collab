@@ -751,6 +751,11 @@
 764|Makstud: {store}
 765|Tühista, vaheta kaarti või vaata kviitungeid
 766|Sinu viimane makse ei läinud läbi. Kontrolli kaarti või vaheta see välja, et tasuline pakett jätkuks.
+767|Maksete ajalugu
+768|Makseid veel ei ole.
+769|Maksmata
+770|Maksud, tagasimaksed ja kviitungid on poe enda lehel.
+771|Kui maksad rakenduste poe kaudu, võtab raha pood, mitte CollabRater. Arveldusvaidlusi lahendab pood ja CollabRateril ei ole nende üle kontrolli. Palun võta ühendust poega.
 1001|Sinu CollabRateri kood
 1002|Sinu CollabRateri kood on {code}\n\nSee kehtib {minutes} minutit. Ära jaga seda kellegagi.\n\nKui sa seda koodi ei küsinud, jäta see kiri tähelepanuta.
 1003|CollabRaterisse sisselogimine

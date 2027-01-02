@@ -468,6 +468,8 @@ O plano pago não tem limite de tempo nem o limite diário de 20 mensagens. Abre
 O plano pago renova-se sozinho todos os meses, através da loja onde pagaste. Para ver a data, abre Definições e depois Planos. Lá diz quando o plano se renova, ou quando termina se o cancelaste.
 Se um pagamento não for aceite, o CollabRater avisa-te. Abre Planos e toca em “Cancelar, mudar de cartão ou ver recibos”. Abre-se a página da própria loja, e lá podes mudar de cartão ou cancelar. O CollabRater nunca vê o número do teu cartão. Depois de mudares o cartão, a loja pode demorar um pouco a tentar de novo.
 Um plano muda-se onde foi comprado. Se o botão não aparecer, abre o CollabRater num dispositivo com essa loja. Se pagaste no nosso site, inicia sessão lá.
+Para veres o que pagaste, toca lá em “Histórico de pagamentos”. A lista mostra cada pagamento com a data e a loja, e o valor quando a loja nos diz. Um pagamento que não foi aceite também aparece. Os impostos, os reembolsos e os recibos estão na página da própria loja.
+Se pagares através de uma loja de aplicações, quem te cobra é a loja, não o CollabRater. A loja trata das disputas de cobrança, e o CollabRater não tem controlo sobre elas. Contacta a loja.
 ## Cancelar
 Cancela na loja através da qual pagaste. Ficas com o plano pago até ao fim do mês. Eliminar a tua conta do CollabRater não para os pagamentos da loja, por isso cancela primeiro lá.
 

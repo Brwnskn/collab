@@ -687,3 +687,8 @@ endsOn|Ends on {date}.|Endet am {date}.
 paidWith|Paid through: {store}|Bezahlt über: {store}
 managePlan|Cancel, change card or see receipts|Kündigen, Karte ändern oder Belege ansehen
 payProblem|Your last payment did not go through. Check your card or change it, so your paid plan can go on.|Deine letzte Zahlung hat nicht geklappt. Prüfe oder ändere deine Karte, damit dein bezahlter Tarif weiterläuft.
+billHistory|Billing history|Zahlungsverlauf
+billNone|No payments yet.|Noch keine Zahlungen.
+billNotPaid|Not paid|Nicht bezahlt
+billNote|Tax, refunds and receipts are on the store’s own page.|Steuer, Erstattungen und Belege findest du auf der Seite des Stores.
+billStore|If you pay through an app store, the store charges you, not CollabRater. The store handles billing disputes, and CollabRater has no control over them. Please contact the store.|Wenn du über einen App-Store bezahlst, bucht der Store das Geld ab, nicht CollabRater. Der Store ist für Streitfälle bei der Abrechnung zuständig, und CollabRater hat darauf keinen Einfluss. Bitte wende dich an den Store.

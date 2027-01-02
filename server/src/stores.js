@@ -100,6 +100,14 @@ export function createGoogle({ packageName, productId, email, privateKey, allowT
         status: ['IN_GRACE_PERIOD', 'ON_HOLD'].includes(state) ? 'problem' : open || state === 'PAUSED' ? 'active' : 'ended',
         renews: open && state !== 'CANCELED' && line.autoRenewingPlan?.autoRenewEnabled !== false,
         paidUntil: open ? until : Math.min(until, clock()),
+        // Google counts every renewal with an order number of its own. After a failure the last one may be the failed one.
+        payment: ['ACTIVE', 'CANCELED'].includes(state) ? {
+          id: line.latestSuccessfulOrderId ?? p.latestOrderId ?? `${proof}:${until}`,
+          ...(line.autoRenewingPlan?.recurringPrice?.currencyCode && {
+            millis: Number(line.autoRenewingPlan.recurringPrice.units ?? 0) * 1000 + Math.round((line.autoRenewingPlan.recurringPrice.nanos ?? 0) / 1e6),
+            currency: line.autoRenewingPlan.recurringPrice.currencyCode,
+          }),
+        } : null,
         // Someone who subscribes again gets a new number. The old one must not count as a second plan.
         replaces: p.linkedPurchaseToken ?? null,
         // Google gives the money back after three days unless we say the purchase arrived.
@@ -159,6 +167,11 @@ export function createApple({
         status: [3, 4].includes(status) && !sale.revocationDate ? 'problem' : open ? 'active' : 'ended',
         renews: open && next?.autoRenewStatus === 1,
         paidUntil: open ? until : Math.min(until, sale.revocationDate ?? Infinity, clock()),
+        // Apple's last sale is always one that was paid.
+        payment: sale.transactionId ? {
+          id: sale.transactionId, at: sale.purchaseDate,
+          ...(sale.currency && Number.isFinite(sale.price) && { millis: sale.price, currency: sale.currency }),
+        } : null,
         replaces: null, finish: null,
       };
     },
@@ -223,6 +236,8 @@ export function createMicrosoft({ productId, tenantId, clientId, clientSecret, c
         externalId: best.id, proof: await fresh(proof, key),
         status: open ? best.recurrenceState === 'InDunning' ? 'problem' : 'active' : 'ended',
         renews: open && best.autoRenew === true,
+        // Microsoft gives no order number and no amount. Every paid month has an end of its own.
+        payment: open && best.recurrenceState !== 'InDunning' ? { id: `${best.id}:${best.expirationTime}` } : null,
         paidUntil: open ? until : Math.min(until, clock()),
         replaces: null, finish: null,
       };

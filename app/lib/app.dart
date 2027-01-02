@@ -11,7 +11,7 @@ import 'help.dart';
 import 'l10n/app_localizations.dart';
 import 'languages.dart';
 import 'opening.dart';
-import 'panels.dart' show PlanFacts, hasWork, saveWork;
+import 'panels.dart' show BillingButton, PlanFacts, hasWork, saveWork;
 import 'screen.dart';
 import 'session.dart' as s;
 import 'setup.dart';
@@ -590,6 +590,7 @@ class _AccountPage extends StatelessWidget {
     return _Page(t.accountTitle, body: t.signedInAs(account.email), session: session, children: [
       Text(account.paid || workspace.paid ? t.planPaid : t.planFree),
       PlanFacts(workspace),
+      BillingButton(workspace),
       Text(t.whyEmail, key: const Key('whyEmail')),
       Text(t.providerNotice),
       const Divider(),

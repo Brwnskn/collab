@@ -742,5 +742,10 @@
   "endsOn": "Jispiċċa fi {date}.",
   "paidWith": "Imħallas permezz ta’: {store}",
   "managePlan": "Ikkanċella, ibdel il-karta jew ara l-irċevuti",
-  "payProblem": "L-aħħar ħlas tiegħek ma għaddiex. Iċċekkja l-karta jew ibdilha, biex il-pjan imħallas tiegħek ikompli."
+  "payProblem": "L-aħħar ħlas tiegħek ma għaddiex. Iċċekkja l-karta jew ibdilha, biex il-pjan imħallas tiegħek ikompli.",
+  "billHistory": "Storja tal-ħlasijiet",
+  "billNone": "Għadhom ma sarux ħlasijiet.",
+  "billNotPaid": "Mhux imħallas",
+  "billNote": "It-taxxa, ir-rifużjonijiet u l-irċevuti jinsabu fuq il-paġna tal-ħanut stess.",
+  "billStore": "Jekk tħallas permezz ta’ ħanut tal-apps, iżommlok il-flus il-ħanut, mhux CollabRater. Il-ħanut jieħu ħsieb it-tilwim dwar il-ħlasijiet, u CollabRater m’għandu l-ebda kontroll fuqu. Jekk jogħġbok ikkuntattja lill-ħanut."
 }

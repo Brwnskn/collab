@@ -468,6 +468,8 @@ Placený tarif nemá časový limit ani denní strop 20 zpráv. Otevři Nastaven
 Placený tarif se každý měsíc obnoví sám přes obchod, ve kterém platíš. Datum najdeš, když otevřeš Nastavení a pak Tarify. Je tam, kdy se tarif obnoví, nebo kdy končí, pokud ho zrušíš.
 Když platba neprojde, CollabRater ti to řekne. Otevři Tarify a klepni na „Zrušit, změnit kartu nebo zobrazit účtenky“. Otevře se stránka samotného obchodu a tam můžeš kartu změnit nebo tarif zrušit. CollabRater číslo tvé karty nikdy nevidí. Po změně karty může chvíli trvat, než to obchod zkusí znovu.
 Tarif se mění tam, kde byl koupen. Pokud tlačítko chybí, otevři CollabRater na zařízení s tímto obchodem. Pokud platíš na našem webu, přihlas se tam.
+Co už je zaplaceno, uvidíš, když tam klepneš na „Historie plateb“. Seznam ukazuje každou platbu s datem a obchodem a částku, pokud nám ji obchod sdělí. Je v něm i platba, která neprošla. Daň, vrácené peníze a účtenky jsou na stránce samotného obchodu.
+Pokud platíš přes obchod s aplikacemi, peníze ti účtuje obchod, ne CollabRater. Spory o platby řeší obchod a CollabRater na ně nemá vliv. Obrať se prosím na obchod.
 ## Zrušení
 Zruš tarif v obchodě, přes který platíš. Placený tarif ti zůstane do konce měsíce. Smazání účtu CollabRater platby v obchodě nezastaví, proto to nejdřív zruš tam.
 

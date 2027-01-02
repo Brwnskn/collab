@@ -742,5 +742,10 @@
   "endsOn": "Kończy się {date}.",
   "paidWith": "Zapłacono przez: {store}",
   "managePlan": "Anuluj, zmień kartę lub zobacz rachunki",
-  "payProblem": "Ostatnia płatność się nie powiodła. Sprawdź kartę lub ją zmień, żeby płatny plan mógł trwać dalej."
+  "payProblem": "Ostatnia płatność się nie powiodła. Sprawdź kartę lub ją zmień, żeby płatny plan mógł trwać dalej.",
+  "billHistory": "Historia płatności",
+  "billNone": "Nie ma jeszcze płatności.",
+  "billNotPaid": "Nie zapłacono",
+  "billNote": "Podatek, zwroty i rachunki są na stronie samego sklepu.",
+  "billStore": "Jeśli płacisz przez sklep z aplikacjami, opłatę pobiera sklep, a nie CollabRater. Sporami o płatności zajmuje się sklep i CollabRater nie ma na nie wpływu. Skontaktuj się ze sklepem."
 }

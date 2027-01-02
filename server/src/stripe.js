@@ -1,6 +1,9 @@
 // Payment for the website and Linux. Stripe shows its own card form, so card numbers never reach us.
 import { hmac, sameText } from './crypto.js';
 
+// Money that has no smaller part, so Stripe's number is already the whole amount.
+const WHOLE = new Set(['bif', 'clp', 'djf', 'gnf', 'jpy', 'kmf', 'krw', 'mga', 'pyg', 'rwf', 'vnd', 'vuv', 'xaf', 'xof', 'xpf']);
+
 const VERSION = '2026-11-18.endive';
 
 export function createStripe({ secretKey, webhookSecret, priceId, siteUrl, clock = Date.now, fetcher = (...a) => fetch(...a) }) {
@@ -25,6 +28,7 @@ export function createStripe({ secretKey, webhookSecret, priceId, siteUrl, clock
     const ends = (sub.items?.data ?? []).map((item) => item.current_period_end ?? 0);
     const paid = sub.status === 'active';
     const over = ['canceled', 'incomplete_expired', 'unpaid', 'paused'].includes(sub.status);
+    const bill = sub.latest_invoice;
     return {
       externalId: sub.id,
       accountId: sub.metadata?.account_id,
@@ -33,6 +37,11 @@ export function createStripe({ secretKey, webhookSecret, priceId, siteUrl, clock
       renews: paid && !sub.cancel_at_period_end && !sub.cancel_at,
       // Only a paid subscription moves the date. An unpaid renewal must not.
       paidUntil: paid ? Math.max(0, ...ends) * 1000 : null,
+      // For the billing history. What was really paid, with tax.
+      payment: bill?.status === 'paid' && bill.amount_paid > 0 ? {
+        id: bill.id, at: (bill.status_transitions?.paid_at ?? bill.created) * 1000,
+        millis: bill.amount_paid * (WHOLE.has(bill.currency) ? 1000 : 10), currency: bill.currency.toUpperCase(),
+      } : null,
     };
   }
 
@@ -57,7 +66,7 @@ export function createStripe({ secretKey, webhookSecret, priceId, siteUrl, clock
     portal: async (customerId) =>
       (await call('POST', 'billing_portal/sessions', { customer: customerId, return_url: `${siteUrl}/` })).url,
     cancelNow: async (id) => facts(await call('DELETE', `subscriptions/${encodeURIComponent(id)}`)),
-    look: async (id) => facts(await call('GET', `subscriptions/${encodeURIComponent(id)}`)),
+    look: async (id) => facts(await call('GET', `subscriptions/${encodeURIComponent(id)}?${new URLSearchParams({ 'expand[]': 'latest_invoice' })}`)),
 
     // Checks that a message really came from Stripe. Returns the event, or null.
     async readEvent(text, header) {

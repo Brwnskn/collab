@@ -742,5 +742,10 @@
   "endsOn": "Konča se {date}.",
   "paidWith": "Plačano prek: {store}",
   "managePlan": "Prekliči, zamenjaj kartico ali si oglej račune",
-  "payProblem": "Zadnje plačilo ni uspelo. Preveri kartico ali jo zamenjaj, da se bo plačljivi paket lahko nadaljeval."
+  "payProblem": "Zadnje plačilo ni uspelo. Preveri kartico ali jo zamenjaj, da se bo plačljivi paket lahko nadaljeval.",
+  "billHistory": "Zgodovina plačil",
+  "billNone": "Plačil še ni.",
+  "billNotPaid": "Ni plačano",
+  "billNote": "Davek, vračila in računi so na strani same trgovine.",
+  "billStore": "Če plačuješ prek trgovine z aplikacijami, ti denar zaračuna trgovina, ne CollabRater. Spore glede plačil rešuje trgovina in CollabRater nanje nima vpliva. Obrni se na trgovino."
 }

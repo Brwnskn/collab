@@ -751,6 +751,11 @@
 764|Fizetés helye: {store}
 765|Lemondás, kártyacsere vagy nyugták
 766|A legutóbbi fizetésed nem sikerült. Ellenőrizd vagy cseréld le a kártyádat, hogy a fizetős csomagod folytatódhasson.
+767|Fizetési előzmények
+768|Még nincs fizetés.
+769|Nincs kifizetve
+770|Az adó, a visszatérítések és a nyugták a bolt saját oldalán vannak.
+771|Ha alkalmazásbolton keresztül fizetsz, a bolt terheli meg a kártyádat, nem a CollabRater. A számlázási vitákat a bolt kezeli, a CollabRaternek nincs ráhatása ezekre. Kérjük, fordulj a bolthoz.
 1001|A CollabRater-kódod
 1002|A CollabRater-kódod: {code}\n\n{minutes} percig érvényes. Ne add meg senkinek.\n\nHa nem te kérted ezt a kódot, hagyd figyelmen kívül ezt az e-mailt.
 1003|Bejelentkezés a CollabRaterbe

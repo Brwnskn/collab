@@ -468,6 +468,8 @@ Abonamentul plătit nu are limită de timp, nici plafonul de 20 de mesaje pe zi.
 Abonamentul plătit se reînnoiește singur în fiecare lună, prin magazinul în care ai plătit. Ca să vezi data, deschide Setări, apoi Abonamente. Acolo scrie când se reînnoiește abonamentul sau când se încheie, dacă ai renunțat.
 Dacă o plată nu reușește, CollabRater îți spune. Deschide Abonamente și atinge „Anulează, schimbă cardul sau vezi chitanțele”. Se deschide pagina magazinului, unde poți schimba cardul sau poți renunța. CollabRater nu vede niciodată numărul cardului tău. După schimbarea cardului poate dura puțin până când magazinul încearcă din nou.
 Un abonament se schimbă acolo unde a fost cumpărat. Dacă butonul lipsește, deschide CollabRater pe un dispozitiv cu acel magazin. Dacă ai plătit pe site-ul nostru, conectează-te acolo.
+Ca să vezi ce ai plătit, atinge acolo „Istoricul plăților”. Lista arată fiecare plată cu data și magazinul, și suma când magazinul ne-o spune. Apare și o plată care nu a reușit. Taxele, rambursările și chitanțele sunt pe pagina magazinului.
+Dacă plătești printr-un magazin de aplicații, magazinul îți ia banii, nu CollabRater. Magazinul se ocupă de disputele privind plățile, iar CollabRater nu are niciun control asupra lor. Te rugăm să contactezi magazinul.
 ## Renunță la abonament
 Renunță în magazinul prin care ai plătit. Păstrezi abonamentul plătit până la sfârșitul lunii. Ștergerea contului CollabRater nu oprește plățile din magazin, așa că renunță mai întâi acolo.
 
