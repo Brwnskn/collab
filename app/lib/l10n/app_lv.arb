@@ -773,5 +773,6 @@
   "projectSame": "Nekas nav mainījies.",
   "projectLegend": "Rindas ar + ir jaunas. Rindu ar − vairs nav.",
   "projectFileNew": "Jauns fails",
-  "projectFileGone": "Faila vairs nav"
+  "projectFileGone": "Faila vairs nav",
+  "projectLineEnd": "↵ ir rindas pārtraukums faila beigās. \\r ir Windows rindas beigas."
 }

@@ -773,5 +773,6 @@
   "projectSame": "Er is niets veranderd.",
   "projectLegend": "Regels met + zijn nieuw. Regels met − zijn weg.",
   "projectFileNew": "Nieuw bestand",
-  "projectFileGone": "Bestand is weg"
+  "projectFileGone": "Bestand is weg",
+  "projectLineEnd": "↵ is het regeleinde aan het einde van het bestand. \\r is een Windows-regeleinde."
 }

@@ -773,5 +773,6 @@
   "projectSame": "Нищо не се е променило.",
   "projectLegend": "Редовете с + са нови. Редовете с − ги няма вече.",
   "projectFileNew": "Нов файл",
-  "projectFileGone": "Файлът го няма"
+  "projectFileGone": "Файлът го няма",
+  "projectLineEnd": "↵ е новият ред в края на файла. \\r е край на ред в Windows."
 }

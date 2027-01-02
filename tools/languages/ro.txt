@@ -790,3 +790,4 @@
 795|Rândurile cu + sunt noi. Rândurile cu − nu mai sunt.
 796|Fișier nou
 797|Fișierul nu mai este
+798|↵ este trecerea la rând nou de la sfârșitul fișierului. \r este un sfârșit de rând Windows.

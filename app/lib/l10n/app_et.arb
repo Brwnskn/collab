@@ -773,5 +773,6 @@
   "projectSame": "Midagi ei muutunud.",
   "projectLegend": "Read märgiga + on uued. Ridu märgiga − enam ei ole.",
   "projectFileNew": "Uus fail",
-  "projectFileGone": "Faili enam ei ole"
+  "projectFileGone": "Faili enam ei ole",
+  "projectLineEnd": "↵ on reavahetus faili lõpus. \\r on Windowsi realõpp."
 }

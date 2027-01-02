@@ -794,3 +794,4 @@
 795|Les lignes avec + sont nouvelles. Les lignes avec − ont disparu.
 796|Nouveau fichier
 797|Le fichier a disparu
+798|↵ est le saut de ligne à la fin du fichier. \r est une fin de ligne Windows.

@@ -790,3 +790,4 @@
 795|Rindas ar + ir jaunas. Rindu ar − vairs nav.
 796|Jauns fails
 797|Faila vairs nav
+798|↵ ir rindas pārtraukums faila beigās. \r ir Windows rindas beigas.

@@ -718,3 +718,4 @@ projectSame|Nothing changed.|Nichts hat sich geändert.
 projectLegend|Lines with + are new. Lines with − are gone.|Zeilen mit + sind neu. Zeilen mit − sind weg.
 projectFileNew|New file|Neue Datei
 projectFileGone|File is gone|Datei ist weg
+projectLineEnd|↵ is the line break at the end of the file. \r is a Windows line ending.|↵ ist der Zeilenumbruch am Ende der Datei. \r ist ein Windows-Zeilenende.

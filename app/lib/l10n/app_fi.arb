@@ -773,5 +773,6 @@
   "projectSame": "Mikään ei muuttunut.",
   "projectLegend": "Rivit, joissa on +, ovat uusia. Rivit, joissa on −, on poistettu.",
   "projectFileNew": "Uusi tiedosto",
-  "projectFileGone": "Tiedosto on poistettu"
+  "projectFileGone": "Tiedosto on poistettu",
+  "projectLineEnd": "↵ on rivinvaihto tiedoston lopussa. \\r on Windowsin rivinvaihto."
 }

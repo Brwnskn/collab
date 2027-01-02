@@ -773,5 +773,6 @@
   "projectSame": "Nic się nie zmieniło.",
   "projectLegend": "Wiersze z + są nowe. Wierszy z − już nie ma.",
   "projectFileNew": "Nowy plik",
-  "projectFileGone": "Pliku już nie ma"
+  "projectFileGone": "Pliku już nie ma",
+  "projectLineEnd": "↵ to znak nowego wiersza na końcu pliku. \\r to zakończenie wiersza w Windows."
 }

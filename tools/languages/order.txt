@@ -795,3 +795,4 @@ projectSame
 projectLegend
 projectFileNew
 projectFileGone
+projectLineEnd

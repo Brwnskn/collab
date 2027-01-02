@@ -773,5 +773,6 @@
   "projectSame": "Nič se ni spremenilo.",
   "projectLegend": "Vrstice s + so nove. Vrstic z − ni več.",
   "projectFileNew": "Nova datoteka",
-  "projectFileGone": "Datoteke ni več"
+  "projectFileGone": "Datoteke ni več",
+  "projectLineEnd": "↵ je prelom vrstice na koncu datoteke. \\r je konec vrstice v sistemu Windows."
 }

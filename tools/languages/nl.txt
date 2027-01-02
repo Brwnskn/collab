@@ -794,3 +794,4 @@
 795|Regels met + zijn nieuw. Regels met − zijn weg.
 796|Nieuw bestand
 797|Bestand is weg
+798|↵ is het regeleinde aan het einde van het bestand. \r is een Windows-regeleinde.

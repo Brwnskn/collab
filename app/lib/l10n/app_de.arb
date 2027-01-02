@@ -773,5 +773,6 @@
   "projectSame": "Nichts hat sich geändert.",
   "projectLegend": "Zeilen mit + sind neu. Zeilen mit − sind weg.",
   "projectFileNew": "Neue Datei",
-  "projectFileGone": "Datei ist weg"
+  "projectFileGone": "Datei ist weg",
+  "projectLineEnd": "↵ ist der Zeilenumbruch am Ende der Datei. \\r ist ein Windows-Zeilenende."
 }

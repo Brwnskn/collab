@@ -790,3 +790,4 @@
 795|Redci s + su novi. Redaka s − više nema.
 796|Nova datoteka
 797|Datoteke više nema
+798|↵ je prijelom retka na kraju datoteke. \r je Windows završetak retka.

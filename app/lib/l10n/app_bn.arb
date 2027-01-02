@@ -773,5 +773,6 @@
   "projectSame": "কিছুই বদলায়নি।",
   "projectLegend": "+ চিহ্নের লাইনগুলো নতুন। − চিহ্নের লাইনগুলো আর নেই।",
   "projectFileNew": "নতুন ফাইল",
-  "projectFileGone": "ফাইলটি আর নেই"
+  "projectFileGone": "ফাইলটি আর নেই",
+  "projectLineEnd": "↵ হলো ফাইলের শেষের লাইন বিরতি। \\r হলো Windows-এর লাইন সমাপ্তি।"
 }

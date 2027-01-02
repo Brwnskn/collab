@@ -790,3 +790,4 @@
 795|Linjer med + er nye. Linjer med − er væk.
 796|Ny fil
 797|Filen er væk
+798|↵ er linjeskiftet i slutningen af filen. \r er et Windows-linjeskift.

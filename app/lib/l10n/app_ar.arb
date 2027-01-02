@@ -773,5 +773,6 @@
   "projectSame": "لم يتغير شيء.",
   "projectLegend": "الأسطر التي تبدأ بعلامة + جديدة. والأسطر التي تبدأ بعلامة − حُذفت.",
   "projectFileNew": "ملف جديد",
-  "projectFileGone": "الملف محذوف"
+  "projectFileGone": "الملف محذوف",
+  "projectLineEnd": "الرمز ↵ هو فاصل السطر في نهاية الملف. والرمز \\r هو نهاية سطر بنمط Windows."
 }

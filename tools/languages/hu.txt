@@ -790,3 +790,4 @@
 795|A + jelű sorok újak. A − jelű sorok eltűntek.
 796|Új fájl
 797|A fájl eltűnt
+798|A ↵ a sortörés a fájl végén. A \r a Windows sorvége.

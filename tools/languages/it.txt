@@ -794,3 +794,4 @@
 795|Le righe con + sono nuove. Le righe con − non ci sono più.
 796|File nuovo
 797|Il file non c’è più
+798|↵ è l’a capo alla fine del file. \r è una fine riga di Windows.

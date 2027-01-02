@@ -773,5 +773,6 @@
   "projectSame": "Ничего не изменилось.",
   "projectLegend": "Строки с + новые. Строк с − больше нет.",
   "projectFileNew": "Новый файл",
-  "projectFileGone": "Файла больше нет"
+  "projectFileGone": "Файла больше нет",
+  "projectLineEnd": "↵ — это перенос строки в конце файла. \\r — это конец строки в Windows."
 }

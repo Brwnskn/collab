@@ -790,3 +790,4 @@
 795|Vrstice s + so nove. Vrstic z − ni več.
 796|Nova datoteka
 797|Datoteke ni več
+798|↵ je prelom vrstice na koncu datoteke. \r je konec vrstice v sistemu Windows.

@@ -773,5 +773,6 @@
   "projectSame": "Semmi sem változott.",
   "projectLegend": "A + jelű sorok újak. A − jelű sorok eltűntek.",
   "projectFileNew": "Új fájl",
-  "projectFileGone": "A fájl eltűnt"
+  "projectFileGone": "A fájl eltűnt",
+  "projectLineEnd": "A ↵ a sortörés a fájl végén. A \\r a Windows sorvége."
 }

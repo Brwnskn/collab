@@ -790,3 +790,4 @@
 795|Rivit, joissa on +, ovat uusia. Rivit, joissa on −, on poistettu.
 796|Uusi tiedosto
 797|Tiedosto on poistettu
+798|↵ on rivinvaihto tiedoston lopussa. \r on Windowsin rivinvaihto.

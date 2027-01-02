@@ -790,3 +790,4 @@
 795|Wiersze z + są nowe. Wierszy z − już nie ma.
 796|Nowy plik
 797|Pliku już nie ma
+798|↵ to znak nowego wiersza na końcu pliku. \r to zakończenie wiersza w Windows.

@@ -773,5 +773,6 @@
   "projectSame": "何も変わっていません。",
   "projectLegend": "+の行は新しい行です。−の行はなくなった行です。",
   "projectFileNew": "新しいファイル",
-  "projectFileGone": "ファイルがなくなりました"
+  "projectFileGone": "ファイルがなくなりました",
+  "projectLineEnd": "↵はファイルの最後の改行です。\\rはWindowsの行末です。"
 }

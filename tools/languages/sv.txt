@@ -790,3 +790,4 @@
 795|Rader med + är nya. Rader med − är borta.
 796|Ny fil
 797|Filen är borta
+798|↵ är radbrytningen i slutet av filen. \r är ett radslut i Windows.

@@ -486,7 +486,7 @@ If you tick more than fits, CollabRater sends it in several messages by itself, 
 ## Save code that an AI wrote
 Under the AI’s answer, tap “Save to project”. Give it a name with an ending, such as answer.md or main.dart. The whole answer is kept in the project exactly as the AI wrote it. Then tick it in your next message, and another AI can check it. This works only in a chat that belongs to a project.
 ## Compare two versions
-Each ZIP and each saved answer has a fingerprint, called SHA-256: a row of letters and numbers. The same fingerprint means that nothing was changed. A new version never replaces an old one. To see the changes, open the project and tap “See what changed”. Lines with + are new. Lines with − are gone. No AI is asked, so it costs nothing. Tick the old and the new part in one message and ask an AI what changed.
+Each ZIP and each saved answer has a fingerprint, called SHA-256: a row of letters and numbers. The same fingerprint means that nothing was changed. A new version never replaces an old one. To see the changes, open the project and tap “See what changed”. Lines with + are new. Lines with − are gone. ↵ is the line break at the end of the file. \r is a Windows line ending. No AI is asked, so it costs nothing. Tick the old and the new part in one message and ask an AI what changed.
 ## What shared files cost
 Bringing in, saving and picking files is free. When you send them, each AI that answers reads them with your own pass key, and its company may charge you. More files and more AIs cost more, so tick only what you need. CollabRater does not set a spending limit. Look at your account with the AI company, and set a limit there if it offers one.
 ## Keep secret files safe

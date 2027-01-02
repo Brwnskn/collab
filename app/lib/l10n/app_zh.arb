@@ -773,5 +773,6 @@
   "projectSame": "没有任何更改。",
   "projectLegend": "带 + 的行是新增的。带 − 的行已删除。",
   "projectFileNew": "新文件",
-  "projectFileGone": "文件已删除"
+  "projectFileGone": "文件已删除",
+  "projectLineEnd": "↵ 是文件末尾的换行。\\r 是 Windows 的行结束符。"
 }

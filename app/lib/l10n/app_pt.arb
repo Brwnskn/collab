@@ -773,5 +773,6 @@
   "projectSame": "Nada mudou.",
   "projectLegend": "As linhas com + são novas. As linhas com − desapareceram.",
   "projectFileNew": "Ficheiro novo",
-  "projectFileGone": "O ficheiro desapareceu"
+  "projectFileGone": "O ficheiro desapareceu",
+  "projectLineEnd": "↵ é a quebra de linha no fim do ficheiro. \\r é um fim de linha do Windows."
 }

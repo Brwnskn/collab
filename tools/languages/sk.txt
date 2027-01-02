@@ -790,3 +790,4 @@
 795|Riadky s + sú nové. Riadky s − už nie sú.
 796|Nový súbor
 797|Súbor už nie je
+798|↵ je koniec riadka na konci súboru. \r je koniec riadka vo Windows.

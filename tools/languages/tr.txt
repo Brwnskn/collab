@@ -786,3 +786,4 @@
 795|+ işaretli satırlar yeni. − işaretli satırlar artık yok.
 796|Yeni dosya
 797|Dosya artık yok
+798|↵ dosyanın sonundaki satır sonudur. \r bir Windows satır sonudur.

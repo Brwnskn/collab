@@ -790,3 +790,4 @@
 795|Eilutės su + yra naujos. Eilučių su − nebėra.
 796|Naujas failas
 797|Failo nebėra
+798|↵ yra eilutės lūžis failo pabaigoje. \r yra „Windows“ eilutės pabaiga.

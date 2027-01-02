@@ -773,5 +773,6 @@
   "projectSame": "Hiçbir şey değişmedi.",
   "projectLegend": "+ işaretli satırlar yeni. − işaretli satırlar artık yok.",
   "projectFileNew": "Yeni dosya",
-  "projectFileGone": "Dosya artık yok"
+  "projectFileGone": "Dosya artık yok",
+  "projectLineEnd": "↵ dosyanın sonundaki satır sonudur. \\r bir Windows satır sonudur."
 }

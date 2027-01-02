@@ -773,5 +773,6 @@
   "projectSame": "Nič sa nezmenilo.",
   "projectLegend": "Riadky s + sú nové. Riadky s − už nie sú.",
   "projectFileNew": "Nový súbor",
-  "projectFileGone": "Súbor už nie je"
+  "projectFileGone": "Súbor už nie je",
+  "projectLineEnd": "↵ je koniec riadka na konci súboru. \\r je koniec riadka vo Windows."
 }

@@ -773,5 +773,6 @@
   "projectSame": "Nu s-a schimbat nimic.",
   "projectLegend": "Rândurile cu + sunt noi. Rândurile cu − nu mai sunt.",
   "projectFileNew": "Fișier nou",
-  "projectFileGone": "Fișierul nu mai este"
+  "projectFileGone": "Fișierul nu mai este",
+  "projectLineEnd": "↵ este trecerea la rând nou de la sfârșitul fișierului. \\r este un sfârșit de rând Windows."
 }

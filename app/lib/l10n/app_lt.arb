@@ -773,5 +773,6 @@
   "projectSame": "Niekas nepasikeitė.",
   "projectLegend": "Eilutės su + yra naujos. Eilučių su − nebėra.",
   "projectFileNew": "Naujas failas",
-  "projectFileGone": "Failo nebėra"
+  "projectFileGone": "Failo nebėra",
+  "projectLineEnd": "↵ yra eilutės lūžis failo pabaigoje. \\r yra „Windows“ eilutės pabaiga."
 }

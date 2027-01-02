@@ -773,5 +773,6 @@
   "projectSame": "Inget har ändrats.",
   "projectLegend": "Rader med + är nya. Rader med − är borta.",
   "projectFileNew": "Ny fil",
-  "projectFileGone": "Filen är borta"
+  "projectFileGone": "Filen är borta",
+  "projectLineEnd": "↵ är radbrytningen i slutet av filen. \\r är ett radslut i Windows."
 }

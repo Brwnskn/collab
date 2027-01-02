@@ -773,5 +773,6 @@
   "projectSame": "Intet er ændret.",
   "projectLegend": "Linjer med + er nye. Linjer med − er væk.",
   "projectFileNew": "Ny fil",
-  "projectFileGone": "Filen er væk"
+  "projectFileGone": "Filen er væk",
+  "projectLineEnd": "↵ er linjeskiftet i slutningen af filen. \\r er et Windows-linjeskift."
 }

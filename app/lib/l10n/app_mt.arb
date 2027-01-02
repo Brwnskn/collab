@@ -773,5 +773,6 @@
   "projectSame": "Ma nbidel xejn.",
   "projectLegend": "Il-linji b’+ huma ġodda. Il-linji b’− m’għadhomx hemm.",
   "projectFileNew": "Fajl ġdid",
-  "projectFileGone": "Il-fajl m’għadux hemm"
+  "projectFileGone": "Il-fajl m’għadux hemm",
+  "projectLineEnd": "↵ hija l-bidla tal-linja fi tmiem il-fajl. \\r hija tmiem ta’ linja tal-Windows."
 }

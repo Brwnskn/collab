@@ -773,5 +773,6 @@
   "projectSame": "Нічого не змінилося.",
   "projectLegend": "Рядки з + нові. Рядків з − більше немає.",
   "projectFileNew": "Новий файл",
-  "projectFileGone": "Файлу більше немає"
+  "projectFileGone": "Файлу більше немає",
+  "projectLineEnd": "↵ — це розрив рядка в кінці файлу. \\r — це кінець рядка у Windows."
 }

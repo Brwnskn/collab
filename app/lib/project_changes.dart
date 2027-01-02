@@ -23,8 +23,19 @@ class FileChange {
 
 /// One line. [sign] is + for a new line, - for one that is gone, a space for one that stayed, and … where lines that stayed are left out.
 class LineChange {
-  const LineChange(this.sign, this.text);
+  const LineChange(this.sign, this.text, {this.newline = false});
   final String sign, text;
+
+  /// The file ends with a line break after this line, and in the other version it does not.
+  final bool newline;
+
+  /// What is on the screen. Two lines that differ only in how they end would look the same, so the ending is shown.
+  String get shown {
+    final windows = sign != ' ' && text.endsWith('\r');
+    return '${windows ? '${text.substring(0, text.length - 1)}\\r' : text}${newline ? '↵' : ''}';
+  }
+
+  bool get showsEnd => newline || (sign != ' ' && text.endsWith('\r'));
 }
 
 List<String> _linesOf(String text) {
@@ -38,6 +49,11 @@ List<String> _linesOf(String text) {
 /// it says that all of the old lines are gone and all of the new ones are new, which is true as well and keeps a phone quick.
 List<LineChange> lineChanges(String old, String now, {int most = 1200}) {
   final a = _linesOf(old), b = _linesOf(now);
+  // A line break at the very end that came or went is a change too. Its line is marked here, so that it differs from the other one.
+  if (a.isNotEmpty && b.isNotEmpty && old.endsWith('\n') != now.endsWith('\n')) {
+    final ends = old.endsWith('\n') ? a : b;
+    ends.last = '${ends.last}\n';
+  }
   var start = 0, endA = a.length, endB = b.length;
   while (start < endA && start < endB && a[start] == b[start]) {
     start++;
@@ -94,7 +110,7 @@ List<LineChange> lineChanges(String old, String now, {int most = 1200}) {
   }
   return [
     for (var i = 0; i < start; i++) LineChange(' ', a[i]),
-    ...middle.reversed,
+    for (final l in middle.reversed) l.text.endsWith('\n') ? LineChange(l.sign, l.text.substring(0, l.text.length - 1), newline: true) : l,
     for (var i = endA; i < a.length; i++) LineChange(' ', a[i]),
   ];
 }
@@ -121,8 +137,11 @@ List<LineChange> shortened(List<LineChange> all, {int around = 3}) {
 
 String _baseOf(String path) => path.split('/').last;
 
-/// Every file that is new, gone or changed. A version with one file in it, such as a saved answer, is only compared with the file of that name,
-/// so the rest of the project does not look as if it were gone.
+/// A saved answer carries the fingerprint of its one file in its name. A ZIP carries the one of the ZIP, also when only one file is in it.
+bool _isAnswer(ProjectFiles all) => all.files.length == 1 && all.version.endsWith('@${all.files.single.hash.substring(0, 16)}.zip');
+
+/// Every file that is new, gone or changed. A saved answer is only compared with the file of that name, so the rest of the project does not
+/// look as if it were gone. A ZIP always counts as the whole project: what is not in it any more is gone.
 List<FileChange> changesBetween(ProjectFiles old, ProjectFiles now) {
   var before = old.files, after = now.files;
   List<ProjectFile> like(ProjectFile one, List<ProjectFile> all) {
@@ -132,9 +151,9 @@ List<FileChange> changesBetween(ProjectFiles old, ProjectFiles now) {
     return named.length == 1 ? [ProjectFile(one.path, named.single.text, named.single.hash)] : const [];
   }
 
-  if (after.length == 1) {
+  if (_isAnswer(now)) {
     before = like(after.single, before);
-  } else if (before.length == 1) {
+  } else if (_isAnswer(old)) {
     after = like(before.single, after);
   }
   final was = {for (final f in before) f.path: f}, is_ = {for (final f in after) f.path: f};
@@ -150,7 +169,13 @@ List<FileChange> changesBetween(ProjectFiles old, ProjectFiles now) {
   ];
 }
 
-List<FileChange> _compare((String, Uint8List, String, Uint8List) two) => changesBetween(readProjectZip(two.$1, two.$2), readProjectZip(two.$3, two.$4));
+/// A version as it is kept, under the name that it got when it came in.
+ProjectFiles keptVersion(String name, Uint8List bytes) {
+  final all = readProjectZip(name, bytes);
+  return ProjectFiles(name, all.digest, all.files, all.skipped, all.bytes);
+}
+
+List<FileChange> _compare((String, Uint8List, String, Uint8List) two) => changesBetween(keptVersion(two.$1, two.$2), keptVersion(two.$3, two.$4));
 
 /// Shows what changed between two versions of this project. The user picks both.
 Future<void> showProjectChanges(BuildContext context, Project project) =>
@@ -170,8 +195,12 @@ class _ProjectChangesState extends State<ProjectChanges> {
   late Future<List<FileChange>> _changes = _read();
   FileChange? _open;
 
-  Future<List<FileChange>> _read() =>
-      Attachment.open([_old, _now], () => compute(_compare, (_old.name, _old.bytes, _now.name, _now.bytes)));
+  /// The two are taken down before the wait. When the user picks others meanwhile, this still reads the ones that it opened,
+  /// and the screen only waits for the newest.
+  Future<List<FileChange>> _read() {
+    final old = _old, now = _now;
+    return Attachment.open([old, now], () => compute(_compare, (old.name, old.bytes, now.name, now.bytes)));
+  }
 
   void _pick({Attachment? old, Attachment? now}) => setState(() {
         _old = old ?? _old;
@@ -233,7 +262,7 @@ class _ProjectChangesState extends State<ProjectChanges> {
                 ),
               ])
             : Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                Text(t.projectLegend, style: soft(context)),
+                Text(open.lines.any((l) => l.showsEnd) ? '${t.projectLegend}\n${t.projectLineEnd}' : t.projectLegend, style: soft(context)),
                 const SizedBox(height: 8),
                 // Code is read from left to right in every language.
                 Expanded(
@@ -249,7 +278,7 @@ class _ProjectChangesState extends State<ProjectChanges> {
                         return Container(
                           color: fill,
                           padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1),
-                          child: Text('${l.sign == '-' ? '−' : l.sign} ${l.text}',
+                          child: Text('${l.sign == '-' ? '−' : l.sign} ${l.shown}',
                               style: const TextStyle(color: Colors.black, fontFamily: 'monospace', fontFamilyFallback: ['Courier New', 'Menlo'], fontSize: 13)),
                         );
                       },

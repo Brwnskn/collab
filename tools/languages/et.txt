@@ -790,3 +790,4 @@
 795|Read märgiga + on uued. Ridu märgiga − enam ei ole.
 796|Uus fail
 797|Faili enam ei ole
+798|↵ on reavahetus faili lõpus. \r on Windowsi realõpp.
