@@ -178,6 +178,17 @@ class World {
       makeClient: keys ? () => MockClient((r) async => http.Response(r.url.host.startsWith('gen') ? '{"models":[{"name":"models/gemini-3-flash","supportedGenerationMethods":["generateContent"]}]}' : '{"data":[{"id":"gpt-6-mini"},{"id":"claude-haiku-5-5"}]}', 200)) : null);
 }
 
+/// Takes a test's folder away. A last save can still be writing in it at that moment, and then it is tried again a little later.
+Future<void> _sweep(Directory folder) async {
+  for (var i = 0; i < 20; i++) {
+    try {
+      return await folder.delete(recursive: true);
+    } on FileSystemException {
+      await Future<void>.delayed(const Duration(milliseconds: 100));
+    }
+  }
+}
+
 Future<Workspace> workspace({DateTime Function()? clock, ClientMaker? client, Vault? vault}) async {
   PracticeAi.usedUp.clear();
   final w = Workspace(vault ?? Vault(null, MemoryStore()),
@@ -2625,7 +2636,7 @@ void main() {
   group('saving', () {
     test('work comes back after closing, is locked on disk, and a damaged file is kept', () async {
       final folder = await Directory.systemTemp.createTemp();
-      addTearDown(() => folder.delete(recursive: true));
+      addTearDown(() => _sweep(folder));
       final store = MemoryStore();
       final file = File('${folder.path}/w');
       final w = await workspace(vault: Vault(file, store));
@@ -2645,7 +2656,7 @@ void main() {
 
     test('photos and files are kept apart from the chats, locked, and written only once', () async {
       final folder = await Directory.systemTemp.createTemp();
-      addTearDown(() => folder.delete(recursive: true));
+      addTearDown(() => _sweep(folder));
       final store = MemoryStore(), file = File('${folder.path}/w');
       List<File> on(String kind) => Directory('${file.path}-$kind').existsSync() ? Directory('${file.path}-$kind').listSync().whereType<File>().toList() : [];
       final photo = Uint8List.fromList([for (var i = 0; i < 300000; i++) (i * 7919) >> 3 & 255]), form = Uint8List.fromList(utf8.encode('%PDF- a form'));
@@ -2693,7 +2704,7 @@ void main() {
 
     test('a backup that misses a photo is never taken for a whole one', () async {
       final folder = await Directory.systemTemp.createTemp();
-      addTearDown(() => folder.delete(recursive: true));
+      addTearDown(() => _sweep(folder));
       final store = MemoryStore(), file = File('${folder.path}/w');
       Attachment photo(String name) => Attachment(name: name, mime: 'image/png', bytes: Uint8List.fromList(utf8.encode('a photo called $name')));
       final first = await workspace(vault: Vault(file, store));
@@ -2738,7 +2749,7 @@ void main() {
 
     test('a backup belongs to one person from beginning to end, also when that person goes and comes back', () async {
       final folder = await Directory.systemTemp.createTemp();
-      addTearDown(() => folder.delete(recursive: true));
+      addTearDown(() => _sweep(folder));
       final w = await workspace(vault: Vault(File('${folder.path}/w'), MemoryStore()));
       await w.openFor('a@example.com');
       late Completer<void> gate;
@@ -2806,7 +2817,7 @@ void main() {
 
     test('two people who make their first backup in the same minute never share a file', () async {
       final folder = await Directory.systemTemp.createTemp();
-      addTearDown(() => folder.delete(recursive: true));
+      addTearDown(() => _sweep(folder));
       final store = MemoryStore(), file = File('${folder.path}/w'), now = DateTime(2027, 1, 1, 12);
       final w = await workspace(vault: Vault(file, store), clock: () => now);
       final kept = <String, String>{};
@@ -2842,7 +2853,7 @@ void main() {
 
     test('nobody hears that a backup came back before it is really saved', () async {
       final folder = await Directory.systemTemp.createTemp();
-      addTearDown(() => folder.delete(recursive: true));
+      addTearDown(() => _sweep(folder));
       final from = await workspace();
       from.current!.messages.add(Message(who: 'user', name: '', text: 'my shop', files: [Attachment(name: 'door.png', mime: 'image/png', bytes: Uint8List.fromList([1, 2, 3]))]));
       final text = await from.backup('correct horse');
@@ -2859,7 +2870,7 @@ void main() {
 
     test('a damaged or missing photo comes back from the backup, in the same chat, and is checked before it counts', () async {
       final folder = await Directory.systemTemp.createTemp();
-      addTearDown(() => folder.delete(recursive: true));
+      addTearDown(() => _sweep(folder));
       final store = MemoryStore(), file = File('${folder.path}/w');
       Attachment photo(String name) => Attachment(name: name, mime: 'image/png', bytes: Uint8List.fromList(utf8.encode('a photo called $name')));
       final first = await workspace(vault: Vault(file, store));
@@ -2894,7 +2905,7 @@ void main() {
 
     test('a save that waits goes to the person it belongs to, also when somebody else signs in meanwhile', () async {
       final folder = await Directory.systemTemp.createTemp();
-      addTearDown(() => folder.delete(recursive: true));
+      addTearDown(() => _sweep(folder));
       final store = MemoryStore(), file = File('${folder.path}/w');
       final v = Vault(file, store);
       await v.own('a@example.com');
@@ -2934,7 +2945,7 @@ void main() {
 
     test('photos from an older copy move out of the chats, and nothing is lost', () async {
       final folder = await Directory.systemTemp.createTemp();
-      addTearDown(() => folder.delete(recursive: true));
+      addTearDown(() => _sweep(folder));
       final store = MemoryStore(), file = File('${folder.path}/w');
       // This is how copies before January 2027 saved them: everything in one file.
       final old = Chat(title: 'Old', seats: [Seat('gpt-oss')], lead: 'gpt-oss', messages: [Message(who: 'user', name: '', text: 'old photo')]).toJson();
@@ -3502,7 +3513,7 @@ void main() {
 
     test('no AI is asked before the start is really written down, and an answer that was not saved is never called ready', () async {
       final folder = await Directory.systemTemp.createTemp();
-      addTearDown(() => folder.delete(recursive: true));
+      addTearDown(() => _sweep(folder));
       var now = DateTime(2027, 1, 1, 10, 1);
       final v = _FullVault(File('${folder.path}/w'), MemoryStore());
       final w = await workspace(vault: v, clock: () => now);
@@ -3534,7 +3545,7 @@ void main() {
 
     test('the notice names exactly what was saved, waits for what is still going on, and never crosses over to another person', () async {
       final folder = await Directory.systemTemp.createTemp();
-      addTearDown(() => folder.delete(recursive: true));
+      addTearDown(() => _sweep(folder));
       final store = MemoryStore(), file = File('${folder.path}/w'), now = DateTime(2027, 1, 1, 10, 1);
       final w = Workspace(Vault(file, store), practice: true, clock: () => now, practicePause: const Duration(milliseconds: 15));
       addTearDown(w.dispose);
@@ -3605,7 +3616,7 @@ void main() {
 
     test('the copy without a screen stops when the app opens, writes everything, and the work is done again', () async {
       final folder = await Directory.systemTemp.createTemp();
-      addTearDown(() => folder.delete(recursive: true));
+      addTearDown(() => _sweep(folder));
       final store = MemoryStore(), file = File('${folder.path}/w'), now = DateTime(2027, 1, 1, 10, 1);
       final away = Workspace(Vault(file, store), practice: true, clock: () => now, practicePause: const Duration(milliseconds: 40));
       addTearDown(away.dispose);
@@ -4011,7 +4022,7 @@ void main() {
       expect(here.messages.where((m) => m.who == 'notice' && m.problem == 'left'), hasLength(3));
 
       final folder = await Directory.systemTemp.createTemp();
-      addTearDown(() => folder.delete(recursive: true));
+      addTearDown(() => _sweep(folder));
       final store = MemoryStore(), file = File('${folder.path}/work');
       final first = await workspace(vault: Vault(file, store));
       first.current!
@@ -4053,7 +4064,7 @@ void main() {
 
     test('LIST-27 another person on the same device never sees the chats', () async {
       final folder = await Directory.systemTemp.createTemp();
-      addTearDown(() => folder.delete(recursive: true));
+      addTearDown(() => _sweep(folder));
       final store = MemoryStore();
       final file = File('${folder.path}/w');
       final w = await workspace(vault: Vault(file, store));
@@ -4232,7 +4243,7 @@ void main() {
 
     test('a key that one person is adding never ends up with the next person on this device', () async {
       final folder = await Directory.systemTemp.createTemp();
-      addTearDown(() => folder.delete(recursive: true));
+      addTearDown(() => _sweep(folder));
       final gate = Completer<void>();
       final w = Workspace(Vault(File('${folder.path}/w'), MemoryStore()), practice: true, needsKeys: true, makeClient: () => company([], wait: () => gate.future), practicePause: Duration.zero);
       addTearDown(w.dispose);
@@ -4388,7 +4399,7 @@ void main() {
 
     test('a key and a seat of an AI that was taken out do not come back with old work', () async {
       final store = MemoryStore(), folder = await Directory.systemTemp.createTemp();
-      addTearDown(() => folder.delete(recursive: true));
+      addTearDown(() => _sweep(folder));
       final file = File('${folder.path}/work');
       await Vault(file, store).save({
         'chats': [(Chat(title: 'Old', seats: [Seat('bielik'), Seat('grok')], lead: 'bielik')..messages.add(Message(who: 'bielik', name: 'Bielik', text: 'I was here'))).toJson()],
@@ -5381,7 +5392,7 @@ void main() {
         folderFor('a.png', made: true), folderFor('a.JPG'), folderFor('a.docx'), folderFor('a.wav'), folderFor('a.mp4'), folderFor('a.collabrater'),
       ], ['Pictures/Created', 'Pictures/Added', 'Documents', 'Audio', 'Video', 'Backups']);
       final folder = await Directory.systemTemp.createTemp();
-      addTearDown(() => folder.delete(recursive: true));
+      addTearDown(() => _sweep(folder));
       expect(freeName(folder, 'Plan.pdf').path, endsWith('/Plan.pdf'));
       File('${folder.path}/Plan.pdf').writeAsStringSync('1');
       File('${folder.path}/Plan (2).pdf').writeAsStringSync('2');
@@ -5524,7 +5535,7 @@ void main() {
 
     test('the mixer adds sounds in the right place and at the right loudness', () async {
       final folder = await Directory.systemTemp.createTemp();
-      addTearDown(() => folder.delete(recursive: true));
+      addTearDown(() => _sweep(folder));
       Track sound(String name, int value, {int rate = mixRate, int channels = 1, double seconds = 1}) {
         final file = File('${folder.path}/$name')..writeAsBytesSync(Int16List.fromList(List.filled((rate * seconds).round() * channels, value)).buffer.asUint8List());
         return Track(name: name, path: file.path, rate: rate, channels: channels, length: seconds);
@@ -5645,7 +5656,7 @@ void main() {
   group('Linux', () {
     test('without password storage, keys stay in a file only this user can open', () async {
       final folder = await Directory.systemTemp.createTemp();
-      addTearDown(() => folder.delete(recursive: true));
+      addTearDown(() => _sweep(folder));
       final place = File('${folder.path}/new/keys.json');
       await Future.wait([KeyFile(place).write('a', '1'), KeyFile(place).write('b', '2')]);
       expect(await KeyFile(place).read('a'), '1');
